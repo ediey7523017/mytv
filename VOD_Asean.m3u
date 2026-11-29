@@ -2607,6 +2607,9 @@ https://www.dropbox.com/scl/fi/9ayig39kfulx0kpw8ehiv/Ice-Cold-Murder-Coffee-and-
 #################################################################### ▶ VOD INDONESIA ###################################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpDJ1J7Efjus2-AGxlHozOStPdnTOjHRr95nK_D7Z9KqzLL75fEsna6k9r&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="▶ VOD INDONESIA",The Ghost and The Gun (2026)
+https://pixeldrain.com/api/file/qB1HTGe3?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/iAMLU1q565yXIdO24dJwucZAGmQ.jpg" group-title="▶ VOD INDONESIA",Sihir Tanah Kubur (2026)
 https://pixeldrain.com/api/file/Tv1yV6uX?download
 
@@ -2709,7 +2712,6 @@ https://pixeldrain.com/api/file/szRsLWWi?download
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/baru49/Suzzanna%20The%20Queen%20Of%20Black%20Magic%202024-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/Ah2F2pzS0St34QDtRyK7AIIMUwP.jpg" group-title="▶ VOD INDONESIA",Suzzanna Malam Jumat Kliwon (2023)
-https://pixeldrain.com/api/file/KPhUsT4i?download
 https://filmovie.github.io/oq90jy/i85FtikK9rZ/k4idF.m3u8
 https://dtacmuar-my.sharepoint.com/personal/mubi1_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EaILCEz-IedDuIJnqDxxpMgBN-xHbx3jXr_9jSitu4V7zA
 
@@ -3229,7 +3231,8 @@ https://www.dropbox.com/scl/fi/bkx3jr90q9111ev0ip8r8/Libang-Libu-2026.mp4?rlkey=
 https://stream.playcdn.de/playlist/d9411dca9cada294aab304f3ad42526a/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/crcpNGqC5l7wzLtrqGx5JXMaMng.jpg" group-title="▶ VOD MALAY",Balas Balik (2025)
-https://playerx.rpmplay.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/Wl1H7nWE_B2dWTUMo-vdcg/ipt/ojqwdcsq/hv5bm1/tt/index-f1-v1-a1.m3u8?v=1766826492
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/k6afLHbcLl92Ml8QDdQnX5Vz7lU.jpg" group-title="▶ VOD MALAY",Akad Yang Hilang (2026)
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/v9ZtOlIJ3HS49UMtS4eli3WMenT.jpg" group-title="▶ VOD MALAY",Tarung Unforgiven (2026)
 https://stream.playcdn.de/playlist/2a079e33140384bc5f31a9d3f1dd8c95/1/0.m3u8?x=1
@@ -3267,9 +3270,6 @@ https://47236.ohflix.workers.dev/0:/a67t55yflix/three/KoleksiMalay/46/Duyung%202
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/oqiOLu0OEicsHq9x4ZcQqrgKkyI.jpg" group-title="▶ VOD MALAY",Sumpahan Jerunei (2023)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/KoleksiMalay/47/zb-Sumpahan%20Jerunei%20(2023)-1-720.mp4
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/k6afLHbcLl92Ml8QDdQnX5Vz7lU.jpg" group-title="▶ VOD MALAY",Akad Yang Hilang (2026)
-https://ptv2026.com/okayru.m3u8?id=12159895734991
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/eGFhFOYZrDz6tFFOhVTzLuzVYY5.jpg" group-title="▶ VOD MALAY",Amira Amir (2026)
 https://47247.ohflix.workers.dev/0:/x41/KoleksiMalay/56/Amira%20Amir%202026-1-720.mp4
@@ -3314,7 +3314,6 @@ https://47247.ohflix.workers.dev/0:/x40/KoleksiMalay/55/Para%20X%20Normal%202025
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kCJHXNU2bZPh9U0jOE94n9aJyap.jpg" group-title="▶ VOD MALAY",Memori (2025)
 https://47247.ohflix.workers.dev/0:/x40/KoleksiMalay/55/Memori%202025-1-720.mp4
-https://www.dropbox.com/scl/fi/1qwc6ottq3bdvgtuu6dib/Memori.2025.720p.MalaySub.mp4?rlkey=gnldbt26udd4hi8o22ieboytj&st=o57wk9mo&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/dUVhcxEPaTw8ns1Q7NgKGdy5ag4.jpg" group-title="▶ VOD MALAY",Bila Esok Ibu Tiada (2024)
 https://47244.ohflix.workers.dev/0:/x40/NewVersion5/baru47/Bila%20Esok%20Ibu%20Tiada%202024-1-720.mp4
