@@ -2,7 +2,6 @@
 
 
 ##################################################################### ▶ VOD KIDS ##########################################################
-#EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyx5utbGAaZzUB9xQfJgQPcdqMzkybuMxnE0Z8Cu9FawY9GbPOaUROYeJs&s=10"
 
 ################################################################## ▶ VOD KIDS SERIES ######################################################
 
@@ -472,355 +471,384 @@ https://vodejitp-asset-playback-b.astro.com.my/v6/default/cmaf-dash-wv/vode/7d0b
 
 ################################################################### Kamen Rider Zi-O #######################################################
 
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E01
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E01
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2001.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E02
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E02
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2002.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E03
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E03
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2003.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E04
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E04
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2004.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E05
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E05
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2005.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E06
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E06
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2006.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E07
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E07
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2007.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E08
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E08
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2008.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E09
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E09
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2009.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E10
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E10
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2010.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E11
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E11
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2011.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E12
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E12
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2012.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E13
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E13
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2013.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E14
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E14
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2014.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E15
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E15
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2015.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E16
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E16
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2016.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E17
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E17
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2017.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E18
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E18
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2018.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E19
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E19
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2019.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E20
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E20
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2020.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E21
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E21
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2021.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E22
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E22
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2022.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E23
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E23
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2023.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E24
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E24
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2024.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E25
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E25
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2025.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E26
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E26
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2026.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E27
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E27
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2027.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E28
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E28
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2028.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E29
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E29
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2029.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E30
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E30
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2030.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E31
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E31
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2031.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E32
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E32
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2032.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E33
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E33
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2033.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E34
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E34
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2034.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E35
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E35
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2035.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E36
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E36
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2036.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E37
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E37
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2037.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E38
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E38
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2038.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E39
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E39
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2039.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E40
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E40
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2040.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E41
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E41
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2041.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E42
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E42
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2042.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E43
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E43
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2043.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E44
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E44
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2044.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E45
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E45
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2045.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E46
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E46
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2046.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E47
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E47
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2047.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E48
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E48
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2048.mp4
-#EXTINF:-1 type="series" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E49
+#EXTINF:-1 type="series" tvg-logo="https://image.tmdb.org/t/p/w1280/mfxCaDok0RsdjRaJ9R9lfCgLdGa.jpg" group-title="▶ VOD KIDS", Kamen Rider Zi-O (2018) E49
 https://sh0w021.ohflix.workers.dev/0:/Show3/end-tv-series/Kamen%20Rider%20Zi-O/KRZio%20-%2049%20END.mp4
 
 
 ###############################################################################################################################
+#EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyx5utbGAaZzUB9xQfJgQPcdqMzkybuMxnE0Z8Cu9FawY9GbPOaUROYeJs&s=10"
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8Ib5YCu3opbGlO8YuQ30tVRYnuc.jpg" group-title="▶ VOD KIDS",Kamen Rider Agito Project G4 (2001)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/8Ib5YCu3opbGlO8YuQ30tVRYnuc.jpg" group-title="▶ VOD KIDS",Kamen Rider Agito Project G4 (2001)
 https://www.dropbox.com/scl/fi/7tbgq0u2og2yws6uvntl6/Rider-Lupa-Ingatan-Project-G4.mp4?rlkey=27sw3w1dya34l65e4nc81pwz0&st=3qvvwieb&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/o4DE92uHtuG8BEalnXDWLhq5yKl.jpg" group-title="▶ VOD KIDS",Kamen Rider Ryuki Episode Final (2002)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/o4DE92uHtuG8BEalnXDWLhq5yKl.jpg" group-title="▶ VOD KIDS",Kamen Rider Ryuki Episode Final (2002)
+https://stream.playcdn.de/playlist/35f4d1c8eb79d5bc97cd35cb5f32d725/5/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/b700bzabiuvuhvqul8tlz/Ryuki_Episode_Final.mkv?rlkey=kwq5klwt2gx53a5idme1tnw5n&st=g1o8rinj&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wGulq1k64WTL6r6QygE25I2JxKb.jpg" group-title="▶ VOD KIDS",Kamen Rider 555 Paradise Lost (2003)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wGulq1k64WTL6r6QygE25I2JxKb.jpg" group-title="▶ VOD KIDS",Kamen Rider 555 Paradise Lost (2003)
 https://www.dropbox.com/scl/fi/2dtloet47vqofppeq32ep/Kamen-Rider-555-Paradise-Lost-2003.mp4?rlkey=t0t2giieftvfuc2rmm1viqc5s&st=7ivjh2kc&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tdQLPHz6CLUYd0PydTSju2nkpfN.jpg" group-title="▶ VOD KIDS",Kamen Rider Blade Missing Ace (2004)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tdQLPHz6CLUYd0PydTSju2nkpfN.jpg" group-title="▶ VOD KIDS",Kamen Rider Blade Missing Ace (2004)
 https://www.dropbox.com/scl/fi/f4kcqd0mkojvt1z8hlhwb/Kamen-Rider-Blade-Missing-Ace-2004.mp4?rlkey=p98revniet2bbuk5t55sto89s&st=4lcvy447&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ywDWzzra3ayHKVmT3HrocA85yl8.jpg" group-title="▶ VOD KIDS",Kamen Rider Hibiki & The Seven War Oni (2005)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ywDWzzra3ayHKVmT3HrocA85yl8.jpg" group-title="▶ VOD KIDS",Kamen Rider Hibiki & The Seven War Oni (2005)
+https://stream.playcdn.de/playlist/a6753454e1f7721c4c35418fb72e0cf5/2/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/8ylpt4ol9guw0nvznsp4w/Hibiki-The-Seven-War-Oni-2005.mp4?rlkey=is19145g2knzhvda0kmjfw1sg&st=tu9uz7yh&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7eRCsy1ES4cTcYSBjuOFaaomFCJ.jpg" group-title="▶ VOD KIDS",Kamen Rider Kabuto God Speed Love (2006)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7eRCsy1ES4cTcYSBjuOFaaomFCJ.jpg" group-title="▶ VOD KIDS",Kamen Rider Kabuto God Speed Love (2006)
 https://www.dropbox.com/scl/fi/raf8k84lym63txs5z86sw/Kamen-Rider-Kabuto-God-Speed-Love-2006.mp4?rlkey=wzl2jvsql2qwhvedcbxrdwt43&st=vrpr75f1&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/48AHpedVGxljPdze25fqhiK11ee.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O I'm Born! (2007)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/48AHpedVGxljPdze25fqhiK11ee.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O I'm Born! (2007)
 https://www.dropbox.com/scl/fi/u5n6budk31z7cx7twu0xl/Kamen-Rider-Den-O-The-Movie-Im-Born.mkv?rlkey=f2jifj2puuf8lu66jwebqk4oj&st=ohky0gtx&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/jYihhpuMbCicwjEFGeahYBm1PG8.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O Final Countdown (2008)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/jYihhpuMbCicwjEFGeahYBm1PG8.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O Final Countdown (2008)
 https://www.dropbox.com/scl/fi/s1rlz1ix0z8frm1ukpvkk/Kamen-Rider-Den-O-Final-Countdown.mkv?rlkey=0zhir39ozm9cg4s6zvbdh9nd3&st=jvuspscf&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wDxOYPQI5jwRIHlJpfA9DxoLxma.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O & Kiva Climax Deka (2008)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wDxOYPQI5jwRIHlJpfA9DxoLxma.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O & Kiva Climax Deka (2008)
 https://www.dropbox.com/scl/fi/tucwnwwast1c39f4zf99x/Kamen-Rider-Den-O-Kiva-Climax-Deka.mkv?rlkey=jutdcxd2bj5walg84o4fgjkhx&st=2htatp46&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pZNhRgJReSLyFMqIDQcmMeIiQVd.jpg" group-title="▶ VOD KIDS",Kamen Rider Decade All Riders vs. Dai-Shocker (2009)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pZNhRgJReSLyFMqIDQcmMeIiQVd.jpg" group-title="▶ VOD KIDS",Kamen Rider Decade All Riders vs. Dai-Shocker (2009)
 https://www.dropbox.com/scl/fi/hbfrz12h64mha0972ntdv/Kamen-rider-Decade-All-Riders-VS-DaiShocker.mp4?rlkey=ydh1ht5kzlghiaijc7swsv48q&st=xctciy25&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/6ueHqbnJAs8pcnq4cDVKuR8ucvU.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O Trilogy Episode Yellow (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6ueHqbnJAs8pcnq4cDVKuR8ucvU.jpg" group-title="▶ VOD KIDS",Kamen Rider Den-O Trilogy Episode Yellow (2010)
 https://www.dropbox.com/scl/fi/orb23tdv91hcknbc5kr1q/Kamen-Rider-Den-O-Trilogy-Episode-Yellow.mkv?rlkey=s84h3ai0pqemqf1fuetf0bjoi&st=q1qoaeaa&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/k53uFP8lLCinMQGP4bY6kuwKLp8.jpg" group-title="▶ VOD KIDS",Kamen Rider W & Decade Movie War (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/k53uFP8lLCinMQGP4bY6kuwKLp8.jpg" group-title="▶ VOD KIDS",Kamen Rider W & Decade Movie War (2010)
+https://stream.playcdn.de/playlist/9c63c2fe5d5de7f7f756ada4d6a954f5/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/lt5lkzgb1eb2dvm5fmcds/Kamen-Rider-W-Decade-Movie-War-2010.mp4?rlkey=jug0t91r7zqv5toryhry2r9pg&st=mrq9061q&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/g6ZhgWU4l24Ifh7rpiOTYzbbouT.jpg" group-title="▶ VOD KIDS",Kamen Rider W Forever A to Z/The Gaia Memories of Fate (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/g6ZhgWU4l24Ifh7rpiOTYzbbouT.jpg" group-title="▶ VOD KIDS",Kamen Rider W Forever A to Z/The Gaia Memories of Fate (2010)
 https://www.dropbox.com/scl/fi/e9yk5zfb0d3gtq7jjnckw/Kamen-Rider-W-Forever-A-to-Z-The-Gaia-Memories-of-Fate-2010.mp4?rlkey=7784xuqwtgenco9hogplw93oj&st=jgjrv4hw&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qIbmmg4YnwemPftvFx9f3XKvCdC.jpg" group-title="▶ VOD KIDS",Kamen Rider W Returns Kamen Rider Accel (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qIbmmg4YnwemPftvFx9f3XKvCdC.jpg" group-title="▶ VOD KIDS",Kamen Rider W Returns Kamen Rider Accel (2011)
 https://www.dropbox.com/scl/fi/596aaqiwkyozlh06hzijf/Kamen-Rider-W-Returns-Kamen-Rider-Accel-2011.mp4?rlkey=74o255bsdmg2tp6nhykyu8vo5&st=3joeeeyf&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/vzjKhUUeaTRX4quxtQWkI2RVb7r.jpg" group-title="▶ VOD KIDS",Kamen Rider W Returns Kamen Rider Eternal (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vzjKhUUeaTRX4quxtQWkI2RVb7r.jpg" group-title="▶ VOD KIDS",Kamen Rider W Returns Kamen Rider Eternal (2011)
+https://stream.playcdn.de/playlist/d4fb8fb620bb7a5fcb717e2a64637e27/5/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/bywudedlz0q7gs51ieqvp/Kamen-Rider-W-Returns-Kamen-Rider-Eternal-2011.mp4?rlkey=tqij0ec6omnzx3c1pjrh43ljx&st=fwej2xjg&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/q8hPXJ7awwShDLUZRxq8yxdibLK.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO & W Featuring Skull Movie Wars Core (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/q8hPXJ7awwShDLUZRxq8yxdibLK.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO & W Featuring Skull Movie Wars Core (2010)
 https://www.dropbox.com/scl/fi/orc5eil1mjw7011vrurdr/Kamen-Rider-OOO-W-Featuring-Skull-Movie-Wars-Core-2011.mp4?rlkey=gjdofg5qwp9s40o4wyhdqaf2z&st=lodyi345&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/enCI82X2GmfopmRggt8v4xOPTyW.jpg" group-title="▶ VOD KIDS",OOO Den-O All Riders Let's Go Kamen Riders (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/enCI82X2GmfopmRggt8v4xOPTyW.jpg" group-title="▶ VOD KIDS",OOO Den-O All Riders Let's Go Kamen Riders (2011)
 https://www.dropbox.com/scl/fi/0h55piu65jlq7rfc1dnzu/OOO-Den-O-All-Riders-Lets-Go-Kamen-Riders-2011.mp4?rlkey=sonyfjaedosd5jnqosmgk3hve&st=33k4hixt&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/77SkoCBagAO1unTpBwTSKAzNbJQ.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO Wonderful The Shogun and the 21 Core Medals (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/77SkoCBagAO1unTpBwTSKAzNbJQ.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO Wonderful The Shogun and the 21 Core Medals (2011)
 https://www.dropbox.com/scl/fi/0fnw4dsvvdrtymvhx4qyq/Kamen-Rider-OOO-the-Shogun-and-the-21-Core-Medals-2011.mp4?rlkey=9lh56gopwdsqmy31n1i5vvrei&st=4nuplutk&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/rMD6t6pLzzAAtVF6A7PgJEC9S1m.jpg" group-title="▶ VOD KIDS",Kamen Rider Fourze & OOO Movie Wars Mega Max (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/rMD6t6pLzzAAtVF6A7PgJEC9S1m.jpg" group-title="▶ VOD KIDS",Kamen Rider Fourze & OOO Movie Wars Mega Max (2011)
+https://stream.playcdn.de/playlist/3f96e29168d3934b72bee00ae72ac3c6/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/zmggnacyjilk8vet9o8q3/Kamen-Rider-Fourze-OOO-MOVIE-War-MEGA-MAX-2012.mp4?rlkey=ws1o1bzak0fbcdkl09sqp8ice&st=05g8u18d&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/315YkN469xibroxtdyDUof6dPoG.jpg" group-title="▶ VOD KIDS",Kamen Rider × Super Sentai Super Hero Wars (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/315YkN469xibroxtdyDUof6dPoG.jpg" group-title="▶ VOD KIDS",Kamen Rider × Super Sentai Super Hero Wars (2012)
 https://www.dropbox.com/scl/fi/f736g1lbf84xkyn2alcdv/Kamen-Rider-Super-Sentai-Super-Hero-Taisen-2012.mp4?rlkey=mr2u8mrisnpwrtmp1701co7be&st=e7wjcubg&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sI8DdwcGdGRMyijc5cLsFHwKCog.jpg" group-title="▶ VOD KIDS",Kamen Rider Fourze The Movie Its Space Time Everybody! (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/sI8DdwcGdGRMyijc5cLsFHwKCog.jpg" group-title="▶ VOD KIDS",Kamen Rider Fourze The Movie Its Space Time Everybody! (2012)
 https://www.dropbox.com/scl/fi/36gejux7ccftnbhzbvb3l/Kamen-Rider-Fourze-Everyone-Lets-Feel-the-Universe-2012.mp4?rlkey=lxjl156yav1170sb8vtsxhnf5&st=2wla0d8j&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/7T5XB93Kgcw7lEF9y84ji4hn8x2.jpg" group-title="▶ VOD KIDS",Kamen Rider Wizard & Fourze Movie Wars Ultimatum (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7T5XB93Kgcw7lEF9y84ji4hn8x2.jpg" group-title="▶ VOD KIDS",Kamen Rider Wizard & Fourze Movie Wars Ultimatum (2012)
+https://stream.playcdn.de/playlist/865cce6838b63331f169e94fc53cdb0c/2/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/p2jesm3a0sks9x7vw4khw/Kamen-Rider-Wizard-Fourze-MOVIE-War-Ultimatum-2013.mp4?rlkey=p8uyu337xq0c4dzgdyefu3rr9&st=tvv2bxqu&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/djDhEs3vnnH0SNtTC2IzLOuu4fd.jpg" group-title="▶ VOD KIDS",Super Hero Wars Z (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/djDhEs3vnnH0SNtTC2IzLOuu4fd.jpg" group-title="▶ VOD KIDS",Super Hero Wars Z (2013)
+https://stream.playcdn.de/playlist/59d9bcd63c25c59a6c86eec922852827/5/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/8ymr6jggusix22uhrwqfe/Super-Hero-Taisen-Z-2013.mp4?rlkey=9oquu81yhbnjyb6prxykt74or&st=yao5ef2g&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/cX5iSQsCeLn1VfLWvSoAEwdTWJk.jpg" group-title="▶ VOD KIDS",Kamen Rider Wizard in Magic Land (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/cX5iSQsCeLn1VfLWvSoAEwdTWJk.jpg" group-title="▶ VOD KIDS",Kamen Rider Wizard in Magic Land (2013)
+https://stream.playcdn.de/playlist/67ab12dba9d921a8ef374e71eb3a50ae/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/aqpagj0a9zqxlkwhojwj4/kamen-rider-wizard-in-magic-land-2013.mp4?rlkey=btvh1t5dbs3expm5s19kh172b&st=3gdekx79&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5vmARcFl54nFgJ5F34ZsHmSsWdc.jpg" group-title="▶ VOD KIDS",Kamen Rider Gaim & Wizard The Fateful Feudal Movie Wars (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5vmARcFl54nFgJ5F34ZsHmSsWdc.jpg" group-title="▶ VOD KIDS",Kamen Rider Gaim & Wizard The Fateful Feudal Movie Wars (2013)
 https://www.dropbox.com/scl/fi/52oa5nvhhyawfp3bligxa/Kamen-Rider-Gaim-Wizard-The-Fateful-Sengoku-2014.mp4?rlkey=hi3295yjs6irhc9iyqfopqa52&st=nysivju7&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/Aizl6PWROQ3bGUnOpXiamkkyZfs.jpg" group-title="▶ VOD KIDS",Heisei Rider vs. Showa Rider Kamen Rider Wars feat. Super Sentai (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/Aizl6PWROQ3bGUnOpXiamkkyZfs.jpg" group-title="▶ VOD KIDS",Heisei Rider vs. Showa Rider Kamen Rider Wars feat. Super Sentai (2014)
 https://www.dropbox.com/scl/fi/nkzi2tde28q5aexlbzag6/Heisei-Riders-vs.-Showa-Riders-Kamen-Rider-Taisen-Super-Sentai-2014.mp4?rlkey=ywtens9fuiavzf1a6z8psdvxa&st=xai5bg38&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eSCaqh6DO2neNkjwFt1DbboJGsb.jpg" group-title="▶ VOD KIDS",Kamen Rider Gaim the Movie Great Soccer Battle! Golden Fruits Cup! (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/eSCaqh6DO2neNkjwFt1DbboJGsb.jpg" group-title="▶ VOD KIDS",Kamen Rider Gaim the Movie Great Soccer Battle! Golden Fruits Cup! (2014)
 https://www.dropbox.com/scl/fi/01eo97lagkpc40pyka0io/Kamen-Rider-Gaim-The-Movie-Great-Soccer-Battle-Golden-Fruits-Cup2014.mp4?rlkey=1lwe81wvh1nkyds3v4ad3wnjs&st=l9fv4ec0&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/hyxV8H3Av3y8HctJb5cNkTLSt0L.jpg" group-title="▶ VOD KIDS",Kamen Rider Drive & Gaim Movie Wars Full Throttle (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/hyxV8H3Av3y8HctJb5cNkTLSt0L.jpg" group-title="▶ VOD KIDS",Kamen Rider Drive & Gaim Movie Wars Full Throttle (2014)
+https://stream.playcdn.de/playlist/e11a63582f62e68be7099a2779595436/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/85kr9vrjnqupb0zd7olzf/Kamen-Rider-Drive-Gaim-MOVIE-War-Full-Throttle-2014.mp4?rlkey=87ll186pekvvtx1l2ktwhttn4&st=hmtturli&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/11a3OSk7BuoSBOh261FZR7Lk2Ec.jpg" group-title="▶ VOD KIDS",Super Hero Wars GP Kamen Rider #3 (2015)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/11a3OSk7BuoSBOh261FZR7Lk2Ec.jpg" group-title="▶ VOD KIDS",Super Hero Wars GP Kamen Rider #3 (2015)
+https://stream.playcdn.de/playlist/4d7e2c70566bad36062ec5eb137bce00/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/xumo8j6mubvlise7n0xfp/Superhero-Wars-GP-Kamen-Rider-3-2015.mp4?rlkey=7pwffhburqp4ai8z4w6ndk1sn&st=h1ddx4nn&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1Szyu1BPryIGAR3bbcxfXBUx858.jpg" group-title="▶ VOD KIDS",Kamen Rider Ghost & Drive Super Movie Wars Genesis (2015)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/1Szyu1BPryIGAR3bbcxfXBUx858.jpg" group-title="▶ VOD KIDS",Kamen Rider Ghost & Drive Super Movie Wars Genesis (2015)
+https://stream.playcdn.de/playlist/b0c309d0fa9785d895d544269249d393/2/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/l2b2efg3lkdn7d3wcrsc7/Kamen-rider-x-kamen-rider-ghost-drive-chou-movie-war-genesis-2015.mp4?rlkey=y2y0tmmltf0ddkldnmgrt44er&st=16cy71rs&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/a4AjuaCc36ImToUVS1C6pSdzwQV.jpg" group-title="▶ VOD KIDS",Kamen Rider Ghost The 100 Eyecons and Ghost’s Fateful Moment (2016)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/a4AjuaCc36ImToUVS1C6pSdzwQV.jpg" group-title="▶ VOD KIDS",Kamen Rider Ghost The 100 Eyecons and Ghost’s Fateful Moment (2016)
+https://stream.playcdn.de/playlist/cba27519beed1a73491b709592c1d621/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/vxgrxhvi7ndn3aqoe7yrc/Kamen-rider-ghost-movie-100-eyecons-ghosts-fateful-moment-2016.mp4?rlkey=2i5dyl7wccd096r08j2r189tx&st=8vmlo01o&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/g9WiAgtGMAuenJapwQXPVkbDWPP.jpg" group-title="▶ VOD KIDS",Kamen Rider Ex-Aid the Movie True Ending (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/g9WiAgtGMAuenJapwQXPVkbDWPP.jpg" group-title="▶ VOD KIDS",Kamen Rider Ex-Aid the Movie True Ending (2017)
+https://stream.playcdn.de/playlist/0af5cb13d7ab76e0f70c5fa0be66d43a/2/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/18hyepuvs3n958ugskhxr/kamen-rider-ex-aid-true-ending-2017.mp4?rlkey=pcvo45r0diw7fmaeemkt5zvu0&st=xapu5sq7&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/xcIBGEUf2f2aOQnTlbLT3NA9W4S.jpg" group-title="▶ VOD KIDS",Kamen Rider Heisei Generations Final Build & Ex-Aid (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/xcIBGEUf2f2aOQnTlbLT3NA9W4S.jpg" group-title="▶ VOD KIDS",Kamen Rider Heisei Generations Final Build & Ex-Aid (2017)
+https://stream.playcdn.de/playlist/569e43c74c9c78488b5d2130553924b9/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/4rxgklaltk2kq07h2hthg/Kamen-Rider-Heisei-Generations-Final-2017.mp4?rlkey=xerolespo22jimhsrjudr52f9&st=li5pyi09&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/i8qAIvjYzzJio4mBf6OXkd3ML8i.jpg" group-title="▶ VOD KIDS",Kamen Rider Build Be The One (2018)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/i8qAIvjYzzJio4mBf6OXkd3ML8i.jpg" group-title="▶ VOD KIDS",Kamen Rider Build Be The One (2018)
 https://www.dropbox.com/scl/fi/m95yzoably0besk7wyjre/Kamen-Rider-Build-Be-the-One.2018.mp4?rlkey=m38nyawqma79c0ru6oh78r47n&st=mipdb67j&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kHMuyjlvNIwhCaDFiRwnl45wF7z.jpg" group-title="▶ VOD KIDS",Kamen Rider Heisei Generations Forever (2018)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kHMuyjlvNIwhCaDFiRwnl45wF7z.jpg" group-title="▶ VOD KIDS",Kamen Rider Heisei Generations Forever (2018)
 https://47229.ohflix.workers.dev/0:/x32/NewVersion/49/Kamen%20Rider%20Heisei%20Generations.mp4
 https://www.dropbox.com/scl/fi/blzv69zoukt4vi4vu6txh/Kamen_Rider_Heisei_Generations_Forever_2018.mp4?rlkey=lfh9vcivdugkdw98tjjfktw40&st=3dfdsrr9&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1dBh2g44wnRUypqPiPwGmCpbce0.jpg" group-title="▶ VOD KIDS",Kamen Rider Zi-O the Movie Over Quartzer (2019)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/1dBh2g44wnRUypqPiPwGmCpbce0.jpg" group-title="▶ VOD KIDS",Kamen Rider Zi-O the Movie Over Quartzer (2019)
+https://stream.playcdn.de/playlist/cf71e6f5143ce0af0613dc53a366d107/5/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/l99rbrhzkvlph1j0kz70t/Kamen_Rider_Zi_O_Over_Quartzer_2019.mp4?rlkey=sv1q4o9imn4djgtm2637tk3of&st=39djxuf8&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/aTTB2rdlYAlLuQa9Y2rAVml4Nqg.jpg" group-title="▶ VOD KIDS",Kamen Rider Reiwa The First Generation (2019)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/aTTB2rdlYAlLuQa9Y2rAVml4Nqg.jpg" group-title="▶ VOD KIDS",Kamen Rider Reiwa The First Generation (2019)
+https://stream.playcdn.de/playlist/8613368af1f16497a063862dfb822f65/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/0dj3xgwhvec3spoxkb1u2/Kamen_Rider_Reiwa_The_First_Generation_2019.mp4?rlkey=ldi0eqqo7dchio8z3mwy55ero&st=lxffid1e&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/mew5d3ZzFfVxFyPZ8ydJb18UOpr.jpg" group-title="▶ VOD KIDS",Kamen Rider Zi-O Next Time Geiz, Majesty (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/mew5d3ZzFfVxFyPZ8ydJb18UOpr.jpg" group-title="▶ VOD KIDS",Kamen Rider Zi-O Next Time Geiz, Majesty (2020)
+https://stream.playcdn.de/playlist/86a6ec40fe1e3abcb8e7132dc51b3a31/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/5hu4dzv4gl0pp39x3b6ew/Kamen-Rider-Zi-O-Next-Time-Geiz-Majesty.mp4?rlkey=4whu2ewwv7uuxsfbfr5bymj3j&st=skzeh9yx&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/fbhCFNn5qhMCfdcqqZmKUKJM84.jpg" group-title="▶ VOD KIDS",Kamen Rider Zero-One Real Time (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/fbhCFNn5qhMCfdcqqZmKUKJM84.jpg" group-title="▶ VOD KIDS",Kamen Rider Zero-One Real Time (2020)
+https://stream.playcdn.de/playlist/f512388e8276361a4334f478d3c4e92e/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/o7lpq4cffl939k4y7k1pt/Kamen-Rider-Zero-One_-Real-X-Time-2020.mp4?rlkey=u542or4cbgh0xuccl9a1cv0ab&st=6bb99seg&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/i5NNmH9Sr2AKRayqxx2TkE1fRQl.jpg" group-title="▶ VOD KIDS",Kamen Rider Saber The Phoenix Swordsman and the Book of Ruin (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/i5NNmH9Sr2AKRayqxx2TkE1fRQl.jpg" group-title="▶ VOD KIDS",Kamen Rider Saber The Phoenix Swordsman and the Book of Ruin (2020)
+https://stream.playcdn.de/playlist/d12ff8d17fcd78ff5040d1157bc6e0ae/5/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/af2gr919xrvzl834z3dza/Kamen-Rider-Saber-Short-Movie-The-Phoenix-Swordsman-2021.mp4?rlkey=ms298yjld3k7cry8tcjr8pmkp&st=tsk67rl8&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tyIBW4AUvACoJwuFZm14e7aptK9.jpg" group-title="▶ VOD KIDS",Kamen Rider Saber Sentai Zenkaiger Super Hero Chronicles (2021)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tyIBW4AUvACoJwuFZm14e7aptK9.jpg" group-title="▶ VOD KIDS",Kamen Rider Saber Sentai Zenkaiger Super Hero Chronicles (2021)
 https://www.dropbox.com/scl/fi/2jqyd71on6f5p9mefd9sj/Kamen-Rider-Saber-Kikai-Sentai-Zenkaiger-Superhero-Senki-2021.mp4?rlkey=hrw055d2p90cfr14covzdcycj&st=6796mimb&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/fnPBGTzP7GDUrxfogx5x0PTeosd.jpg" group-title="▶ VOD KIDS",Kamen Rider Revice The Movie (2021)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/fnPBGTzP7GDUrxfogx5x0PTeosd.jpg" group-title="▶ VOD KIDS",Kamen Rider Revice The Movie (2021)
 https://www.dropbox.com/scl/fi/6uq62tyf26gwwu1m5xgsb/Kamen-Rider-Revice-The-Movie-2021.mp4?rlkey=m1mqnvckzg44pgz6bictj3dk2&st=4l01a661&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/veMeadVbwoa2V7kzzNzoS2yQ59D.jpg" group-title="▶ VOD KIDS",Kamen Rider Beyond Generations (2021)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/veMeadVbwoa2V7kzzNzoS2yQ59D.jpg" group-title="▶ VOD KIDS",Kamen Rider Beyond Generations (2021)
 https://www.dropbox.com/scl/fi/z3kpdnotnwwkxgo6b2o0l/Kamen-Rider_-Beyond-Generations-2021.mp4?rlkey=gldfpt1bcbdt7x71pip37jgrq&st=imgvhzz1&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/vQN39hLDMInXI1pa7Gt4zf1LoF9.jpg" group-title="▶ VOD KIDS",Kamen Rider Revice the Movie Battle Familia (2022)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vQN39hLDMInXI1pa7Gt4zf1LoF9.jpg" group-title="▶ VOD KIDS",Kamen Rider Revice the Movie Battle Familia (2022)
 https://www.dropbox.com/scl/fi/rvuq4ucatsq94z2estcv1/Kamen-Rider-Revice_-Battle-Familia-2022.mkv?rlkey=1404z7dglnnb1ppcrwn5o22qv&st=jitqfy5d&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/jqTWihvV6P5TMiCQ6klCe9S7Oz3.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO 10th The Core Medals of Resurrection (2022)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/jqTWihvV6P5TMiCQ6klCe9S7Oz3.jpg" group-title="▶ VOD KIDS",Kamen Rider OOO 10th The Core Medals of Resurrection (2022)
 https://www.dropbox.com/scl/fi/8cuzwp6tp1rcudy4l62x5/Kamen-Rider-OOO-10th-Core-Medal-of-Resurrection-2021.mp4?rlkey=nkjhz3fly1iwk6ja7x9qc89jw&st=pxozcrmw&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wwKOQPKYijGqLdqY7Bp4orYmA5E.jpg" group-title="▶ VOD KIDS",Kamen Rider Geats × Revice Movie Battle Royale (2022)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wwKOQPKYijGqLdqY7Bp4orYmA5E.jpg" group-title="▶ VOD KIDS",Kamen Rider Geats × Revice Movie Battle Royale (2022)
 https://www.dropbox.com/scl/fi/dvp1yzi7mn9xihgqtu84w/Kamen-Rider-Geats-Revice-Movie-Battle-Royale-2022.mp4?rlkey=ex4hy2w6b7jko6bu6gv3ddrxa&st=989q3ta6&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kiXsuX5qAFUxHvf9BM7MPadFq62.jpg" group-title="▶ VOD KIDS",Kamen Rider Geats: 4 Aces and the Black Fox (2023)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kiXsuX5qAFUxHvf9BM7MPadFq62.jpg" group-title="▶ VOD KIDS",Kamen Rider Geats: 4 Aces and the Black Fox (2023)
 https://www.dropbox.com/scl/fi/ia82iewqwmt6a7808wvc4/Kamen-Rider-Geats-The-Movie-4-Aces-and-the-Black-Fox-2023.mp4?rlkey=5q9b48h6nb7iw74cw8dabwbj0&st=ioq763tj&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kmRtuHki8WAIzt9zkF849WbOws5.jpg" group-title="▶ VOD KIDS",Kamen Rider The Winter Movie Gotchard & Geats (2023)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kmRtuHki8WAIzt9zkF849WbOws5.jpg" group-title="▶ VOD KIDS",Kamen Rider The Winter Movie Gotchard & Geats (2023)
 https://www.dropbox.com/scl/fi/bceezjatrx6ihcqhgbmx8/Kamen-Rider-The-Winter-Movie-Gotchard-Geats2023.mp4?rlkey=0iysoe0oo8abv6kcgxxkp2sc4&st=byirhcok&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qf73jO3I2NkhtgEKo0U2b8znLy8.jpg" group-title="▶ VOD KIDS",Kamen Rider 555 20th Paradise Regained (2024)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qf73jO3I2NkhtgEKo0U2b8znLy8.jpg" group-title="▶ VOD KIDS",Kamen Rider 555 20th Paradise Regained (2024)
+https://stream.playcdn.de/playlist/e72a29d40e3f7b8b8cffe93496ff5a0c/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/1p848ysmfs0mrjt21cpkw/Kamen-Rider-555-20th_-Paradise-Regained-2024.mp4?rlkey=mkaxjt95iifhg4rknx5ogk7kx&st=6yyjt4w3&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/h0Kggr3bkXqJdXIri8XAxy1NhUp.jpg" group-title="▶ VOD KIDS",Kamen Rider Gotchard: The Future Daybreak (2024)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/h0Kggr3bkXqJdXIri8XAxy1NhUp.jpg" group-title="▶ VOD KIDS",Kamen Rider Gotchard: The Future Daybreak (2024)
 https://www.dropbox.com/scl/fi/8i9q08o5vawzkd5glr5io/Kamen_Rider_Gotchard_The_MovieThe_Future_Daybreak2024.mp4?rlkey=mclvptvn81u2bt42nhwqzlzrk&st=3q8sdr6j&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/5y41tKwuRInEjpFWVIC1oKQqSOm.jpg" group-title="▶ VOD KIDS",Kamen Rider Gavv Invaders of the Candy House (2025)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5y41tKwuRInEjpFWVIC1oKQqSOm.jpg" group-title="▶ VOD KIDS",Kamen Rider Gavv Invaders of the Candy House (2025)
 https://www.dropbox.com/scl/fi/z1mpbdlqq0b2ygbsnbev9/Kamen_Rider_GavvThe_Candy_House_Invaders2025.mp4?rlkey=xrz4p9qjd2okdnkrryrjdi6pn&st=dbs8kc2i&dl=1
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/xVaaL0RG2AkGYcfxXTMoTTDKOXR.jpg" group-title="▶ VOD KIDS",Kamen Rider ZEZTZ Farewell Mission (2026)
+https://stream.playcdn.de/playlist/562f54c42e629e9704d479764f95f7b7/1/0.m3u8?x=1
+
 ===========================================================================================================================================
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wHZQMxAyFUfCU8kHF50GcO2NHVB.jpg" group-title="▶ VOD KIDS",Ultraman Mebius & Ultra Brothers (2006)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wHZQMxAyFUfCU8kHF50GcO2NHVB.jpg" group-title="▶ VOD KIDS",Ultraman Mebius & Ultra Brothers (2006)
 https://www.dropbox.com/scl/fi/5xvyn8wkg0xpodi585su6/Ultraman-Mebius-dan-Ultra-Brothers.mp4?rlkey=3rux572u8xjrruw21dbngnpao&st=41dfoo4p&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kPQcEXuI9Yz1nlEYXXBBPKy0Nyw.jpg" group-title="▶ VOD KIDS",Superior Ultra 8 Brothers (2008)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kPQcEXuI9Yz1nlEYXXBBPKy0Nyw.jpg" group-title="▶ VOD KIDS",Superior Ultra 8 Brothers (2008)
 https://www.dropbox.com/scl/fi/o7al7p6dyheqxly3iyige/Superior-Ultraman-8-Brothers-2008.mp4?rlkey=c45s54hidbqryc7oky1db0ji6&st=0kufrnvz&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gylqnQIeXF6pN08UBqY7B82Myxg.jpg" group-title="▶ VOD KIDS",Mega Monster Battle Ultra Galaxy Legends The Movie (2009)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gylqnQIeXF6pN08UBqY7B82Myxg.jpg" group-title="▶ VOD KIDS",Mega Monster Battle Ultra Galaxy Legends The Movie (2009)
 https://www.dropbox.com/scl/fi/t2b82oaetvspnvyl0cods/Mega_Monster_Battle_Ultra_Galaxy_2009.mkv?rlkey=xm9165nbowvjjaj8et9si4lwd&st=hdi70227&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/sm2hvflBrIt73PZP6ODrpWvfyrI.jpg" group-title="▶ VOD KIDS",Ultraman Zero: The Revenge of Belial (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/sm2hvflBrIt73PZP6ODrpWvfyrI.jpg" group-title="▶ VOD KIDS",Ultraman Zero: The Revenge of Belial (2010)
 https://www.dropbox.com/scl/fi/a1baum7v1dq7hc4djftgm/Ultraman_Zero_The_Revenge_of_Belial_2010.mp4?rlkey=igpc7ynfwwg9yqzqtf3feeye3&st=2rn7ohkc&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/nGI8n07wKs9oEj26havBGPlBapG.jpg" group-title="▶ VOD KIDS",Ultraman Saga (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nGI8n07wKs9oEj26havBGPlBapG.jpg" group-title="▶ VOD KIDS",Ultraman Saga (2012)
+https://stream.playcdn.de/playlist/40f8a21411e96e812db6e12c7d127e3b/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/2321ermsa76zi6gi1c6xj/Ultraman-Saga-The-Movie-2012.mkv?rlkey=kv446x9vw96lrebtbiohlli7t&st=30rt5uy7&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/2Z0itOlWg958vluJFwh54kk459c.jpg" group-title="▶ VOD KIDS",Ultraman Ginga S the Movie Showdown! The 10 Ultra Warriors! (2015)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/2Z0itOlWg958vluJFwh54kk459c.jpg" group-title="▶ VOD KIDS",Ultraman Ginga S the Movie Showdown! The 10 Ultra Warriors! (2015)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru45/Ultraman%20Ginga%20S%20the%20Movie%20Showdown%20the%2010%20Ultra%20Warriors%202024-1-720.mp4
 https://www.dropbox.com/scl/fi/d65w4ze3zmkvukvwi3oj1/Ultraman-Ginga-S-The-Movie-2015.mp4?rlkey=2qi6n3cdwwhdebqpmd9n360o5&st=egyf6rao&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ddHXJzoYjN2uccHG4K5H6pwQ9BC.jpg" group-title="▶ VOD KIDS",Ultraman X The Movie Here He Comes! Our Ultraman (2016)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ddHXJzoYjN2uccHG4K5H6pwQ9BC.jpg" group-title="▶ VOD KIDS",Ultraman X The Movie Here He Comes! Our Ultraman (2016)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru45/Ultraman%20X%20the%20Movie%20Here%20He%20Comes%20Our%20Ultraman%202024-1-720.mp4
 https://www.dropbox.com/scl/fi/hpxzdavm3k8r7ahj87bd0/Ultraman_X_the_Movie2016.mp4?rlkey=6q22njcyp54gw0xmaa2n0bw8h&st=a4ifowwq&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wP9KdWkSGWEKyGuMBGfxGjJdHLx.jpg" group-title="▶ VOD KIDS",Ultraman Orb Lend Me the Power of Bonds! (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wP9KdWkSGWEKyGuMBGfxGjJdHLx.jpg" group-title="▶ VOD KIDS",Ultraman Orb Lend Me the Power of Bonds! (2017)
 https://www.dropbox.com/scl/fi/9731wzyecozagc7xckqh6/Ultraman-Orb-The-Movie-2017.mp4?rlkey=kdf3k9x7f52hv3qkx3kt1i2qm&st=sun4h9jt&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1BeeMq1Ul6ic7gjGOCr2lcmJVXZ.jpg" group-title="▶ VOD KIDS",Ultraman Geed the Movie Connect! The Wishes!! (2018)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/1BeeMq1Ul6ic7gjGOCr2lcmJVXZ.jpg" group-title="▶ VOD KIDS",Ultraman Geed the Movie Connect! The Wishes!! (2018)
 https://www.dropbox.com/scl/fi/9brgr06uhtc3dui9j4t2i/Ultraman-Geed-The-Movie-2018.mp4?rlkey=5jlyjg5yhs2tz6cc936cf48re&st=nx7kr8fk&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/pGvtKClq2x4DvvinmNnYwYeKups.jpg" group-title="▶ VOD KIDS",Ultraman R/B The Movie Select! The Crystal of Bond (2019)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pGvtKClq2x4DvvinmNnYwYeKups.jpg" group-title="▶ VOD KIDS",Ultraman R/B The Movie Select! The Crystal of Bond (2019)
+https://stream.playcdn.de/playlist/b3b8ec15950f74fea97976572b048509/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/d9txp687w1zmz35u2zkns/Ultraman_RB_The_Movie_2019.mkv?rlkey=bgvoxotrttak5y1o2u72pgpu6&st=cafgl6o4&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/oF750ITKUAOaEGmIVkraH9S1Ijm.jpg" group-title="▶ VOD KIDS",Ultraman Taiga The Movie New Generation Climax (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/oF750ITKUAOaEGmIVkraH9S1Ijm.jpg" group-title="▶ VOD KIDS",Ultraman Taiga The Movie New Generation Climax (2020)
 https://www.dropbox.com/scl/fi/vjzk0s4uwwvs0fc3sqkzy/Ultraman-Taiga-The-Movie-2020.mkv?rlkey=zp5xuna6a1tc4dfdl20oktc1o&st=c5vivxq8&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/3uJxz99nrQ23EE6nFDGBKi0gqdY.jpg" group-title="▶ VOD KIDS",Ultraman Trigger Episode Z (2022)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/3uJxz99nrQ23EE6nFDGBKi0gqdY.jpg" group-title="▶ VOD KIDS",Ultraman Trigger Episode Z (2022)
 https://www.dropbox.com/scl/fi/jowv2796lacp4ejq24oe0/Ultraman-Trigger-Episode-Z-2022.mp4?rlkey=g00t6y7zqtec5ksfw4dnrd63p&st=mp52y0hw&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/bWxbx5SeN089UyDaIwaFulG6Zvs.jpg" group-title="▶ VOD KIDS",Ultraman Decker Finale Journey to Beyond (2023)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/bWxbx5SeN089UyDaIwaFulG6Zvs.jpg" group-title="▶ VOD KIDS",Ultraman Decker Finale Journey to Beyond (2023)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru45/Ultraman%20Decker%20Finale%20Journey%20to%20Beyond%20(2023)-MalayDub-1-720.mp4
 https://www.dropbox.com/scl/fi/icx4nvcoiz17lwthdmpeg/Ultraman_Decker_Finale_Journey_to_Beyond_2023.mp4?rlkey=dy92u7xwkqmpoftnalk0og0r7&st=b8bv23kz&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/kTOzTqTL4wemAe4tZSAMnYaDCQQ.jpg" group-title="▶ VOD KIDS",Ultraman Blazar The Movie Tokyo Kaiju Showdown (2024)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kTOzTqTL4wemAe4tZSAMnYaDCQQ.jpg" group-title="▶ VOD KIDS",Ultraman Blazar The Movie Tokyo Kaiju Showdown (2024)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru44/Ultraman%20Blazar%20The%20Movie%20Tokyo%20Kaiju%20Showdown%202024-1-720.mp4
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wRcJFL8t5BcNM7BloKzGusvUsm8.jpg" group-title="▶ VOD KIDS",Ultraman Arc The Movie The Clash of Light and Evil (2025)
+https://stream.playcdn.de/playlist/8f3fe716edf46764c5ef8d13555e8249/1/0.m3u8?x=1
+
 ===============================================================================================================================================
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/vBv8iOFPLnXmtELUjcFc7OKHsR4.jpg" group-title="▶ VOD KIDS",Stand by Me Doraemon 2 (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//vBv8iOFPLnXmtELUjcFc7OKHsR4.jpg" group-title="▶ VOD KIDS",Stand by Me Doraemon 2 (2020)
 https://www.dropbox.com/scl/fi/f4eiw6ockdrhn64ycfl95/Stand.by.Me.Doraemon.2.2020.720p.BR.MalayDUB.MSM.mp4?rlkey=at5y80s0senyd0ihhm45qpy43&st=0r7ugioc&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/wc7XQbfx6EIQqCuvmBMt3aisb2Y.jpg" group-title="▶ VOD KIDS",Stand by Me Doraemon (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//wc7XQbfx6EIQqCuvmBMt3aisb2Y.jpg" group-title="▶ VOD KIDS",Stand by Me Doraemon (2014)
 https://www.dropbox.com/scl/fi/fapu5n1c7y4tg390nhn44/Stand.by.Me.Doraemon.2014.720p.BR.MalayDUB.MSM.mp4?rlkey=f8aa3bqwj5s42ou2hzvfia1pz&st=m7jvr2o4&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/mKkYq96Qf8duNWds7aBqzAXDpje.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the New Castle of the Undersea Devil (2026)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//mKkYq96Qf8duNWds7aBqzAXDpje.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the New Castle of the Undersea Devil (2026)
 https://playerx.rpmplay.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/uqIR_BBzYl-uNbW3GcGEzg/meb/iplje58n/kfh3qf/tt/index-f1-v1-a1.m3u8?v=1766826492
 https://www.dropbox.com/scl/fi/7nbh6kht31lrsk3e4tc22/Doraemon.New.Nobita.and.the.Castle.of.the.Undersea.Devil.mp4?rlkey=jrptntn5vkx7hedzffk8febs9&st=79z9me7u&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://www.gscmovies.com.my/wp-content/uploads/2025/06/6.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Art World Tales (2025)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/scVA8g9J0xIhRmywxScDjKZpp7v.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Art World Tales (2025)
 https://stream.playcdn.de/playlist/a244dda58f66bbe86d4f85c3d9e09125/4/480.m3u8?x=1
 https://www.dropbox.com/scl/fi/uet0dmmdxoqs91xna2vof/Doraemon-Nobita-s-Art-World-Tales-2025.mkv?rlkey=klubwoxpa3pqf7uq1ykjgpjde&st=zqj9fyhc&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Earth Symphony (2024)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//1W5Kg4K27U3dx9Kxb8DaE6WFLHI.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Earth Symphony (2024)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/baru49/Doraemon%20the%20Movie%20Nobitas%20Earth%20Symphony%202024-1-720.mp4
 https://www.dropbox.com/scl/fi/xy2bn15mukxrssa49rtzb/Doraemon-Nobita-s-Earth-Symphony-2024.mp4?rlkey=to5a39hkbvwp9aylr3mvhl35z&st=jcc07fpp&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/uux6M8z3hxLDkq8LXSzq8528mrq.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Sky Utopia (2023)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//uux6M8z3hxLDkq8LXSzq8528mrq.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Sky Utopia (2023)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru45/Doraemon%20The%20Movie%20Nobitas%20Sky%20Utopia%202023-1-720.mp4
 https://www.dropbox.com/scl/fi/5y55a8eg1v8zy76ade59s/Doraemon.Nobitas.Sky.Utopia.2023.720p.BluRay.MalaySub.MSM.mp4?rlkey=9v9nxfjeerajjj4azck6zvuw9&st=6wwcczqt&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/48gKZioIDeUOI0afbYv3kh9u9RQ.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Little Star Wars 2021 (2022)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//48gKZioIDeUOI0afbYv3kh9u9RQ.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Little Star Wars 2021 (2022)
 https://stream.playcdn.de/playlist/04da22fc98450044e492a67be30377e8/1/480.m3u8
 https://www.dropbox.com/scl/fi/d07vb9tunqremmmh2m4oz/Doraemon-Nobita-s-Little-Star-Wars-2021.mp4?rlkey=lhvq9xidwnmceklumwp5x4yl3&st=aojb88aa&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://i.pinimg.com/736x/a7/f2/94/a7f294bcaeab316ae250fc55aa4e2aea.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's New Dinosaur (2020)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wxCZmXRJa8hSv1Tpih8TBSR4o6b.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's New Dinosaur (2020)
 https://47234.ohflix.workers.dev/0:/x35/NewVersion3/baru30/Doraemon%20The%20Movie%20Nobitas%20New%20Dinosaur%20(2020).mp4
 https://www.dropbox.com/scl/fi/wrs3tf2jio7kleb10wl9a/Doraemon-Nobita-s-New-Dinosaur-2020.mp4?rlkey=kc3rzkq34eb56b1ljwsocpj0r&st=6vy2h9yu&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/zAZ43208e643rB3pcx8jsLqc6B9.jpg" group-title="▶ VOD KIDS",Doraemon Nobita's Chronicle of the Moon Exploration (2019)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//zAZ43208e643rB3pcx8jsLqc6B9.jpg" group-title="▶ VOD KIDS",Doraemon Nobita's Chronicle of the Moon Exploration (2019)
 https://www.dropbox.com/scl/fi/a6hy4r1es8esd5g86nzqd/Doraemon.Movie.2019.720p.BR.MalayDub.ProAce.mp4?rlkey=kh6gmmq5ejh33qtpqzik3779x&st=xrrrsvqm&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://resizing.flixster.com/-XZAfHZM39UwaGJIFWKAE8fS0ak=/v3/t/assets/p17615942_v_v13_ac.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Treasure Island (2018)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/t1YkpYAxzD1lxNbjoZBpvYWkucO.jpg" group-title="▶ VOD KIDS",Doraemon the Movie Nobita's Treasure Island (2018)
 https://www.dropbox.com/scl/fi/xy60ct9rgoydivw2hgqye/Doraemon.Movie.2018.720p.BR.MalayDub.ProAce.mp4?rlkey=2lnipvayfo8tmtfqzb4ou6f4n&st=ko1n9lbe&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/hcydn0Lr3DAixZFOaUmjoqoIFU6.jpg" group-title="▶ VOD KIDS",Doraemon Great Adventure in the Antarctic Kachi Kochi (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//hcydn0Lr3DAixZFOaUmjoqoIFU6.jpg" group-title="▶ VOD KIDS",Doraemon Great Adventure in the Antarctic Kachi Kochi (2017)
 https://www.dropbox.com/scl/fi/h0wp81bgj4uzm7vkxsb1j/Doraemon.Movie.2017.720p.BR.MalayDub.ProAce.mp4?rlkey=qjwemlff939hzrmztvdmi4tto&st=6mjiix81&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/yF6pCSsRKkN5RzeU01OzXOzTyVQ.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the Birth of Japan (2016)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//yF6pCSsRKkN5RzeU01OzXOzTyVQ.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the Birth of Japan (2016)
 https://www.dropbox.com/scl/fi/6en57457jsxukkme8hb17/Doraemon.Movie.2016.720p.BR.MalayDub.MSM.mp4?rlkey=4phl7cl40vmbpkujxybtarcto&st=9arv72bp&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/pYVJgcuCU9swa7GEujygsRdkSQd.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the Space Heroes (2015)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//pYVJgcuCU9swa7GEujygsRdkSQd.jpg" group-title="▶ VOD KIDS",Doraemon Nobita and the Space Heroes (2015)
 https://www.dropbox.com/scl/fi/343hqmdrggob6ltfyp2t1/Doraemon.Movie.2015.720p.BR.MalayDub.ProAce.mp4?rlkey=c3tlgd077y7ir8vmv5bhq4pt6&st=s3v5k89t&dl=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_face/xKGMXQFGca4nKcO308aZ6nWz0Gc.jpg" group-title="▶ VOD KIDS",Doraemon New Nobita's Great Demon-Peko and the Exploration Party of Five (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280//xKGMXQFGca4nKcO308aZ6nWz0Gc.jpg" group-title="▶ VOD KIDS",Doraemon New Nobita's Great Demon-Peko and the Exploration Party of Five (2014)
 https://www.dropbox.com/scl/fi/w2xpev2uivrpbrnghf860/Doraemon-Nobita-in-the-New-Haunts-of-Evil-Peko-and-the-Five-Explorers-2014.mp4?rlkey=bhpfdlhwpb5ecska9h20fgojh&st=r1q592sz&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/cOPhayPb0YzO8GfC4sNmntV9FWE.jpg" group-title="▶ VOD KIDS",Doraemon Nobita's Secret Gadget Museum (2013)
@@ -881,7 +909,7 @@ https://www.dropbox.com/scl/fi/0yj56rme54yhh0knbkvfi/Kingsglaive-Final-Fantasy-X
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pqyY7IEWkCWNZ7EuRStQaJITEta.jpg" group-title="▶ VOD KIDS",The Cat Returns (2002)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/71/The%20Cat%20Returns%20(2002)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/A5MP1guV8pbruieG0tnpPIbaJtt.jpg" group-title="▶ VOD KIDS",Rango (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/A5MP1guV8pbruieG0tnpPIbaJtt.jpg" group-title="▶ VOD KIDS",Rango (2011)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Rango%202011-1-720.mp4
 
 
@@ -983,47 +1011,47 @@ https://www.dropbox.com/scl/fi/atrjv8ruasdq0kxp8ob8f/Papa.Zola.The.Movie.2025.mp
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zT7Lhw3BhJbMkRqm9Zlx2YGMsY0.jpg" group-title="▶ VOD KIDS",KPop Demon Hunters (2025)
 https://47244.ohflix.workers.dev/0:/x40/NewVersion5/baru47/KPop%20Demon%20Hunters%20(2025)MalayDub-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" group-title="▶ VOD KIDS",Swapped (2026)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" group-title="▶ VOD KIDS",Swapped (2026)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Swapped%202026-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" group-title="▶ VOD KIDS",Swapped (2026) MalayDub
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tHhxWxge06goXU6ZQH1hj7vK8Hd.jpg" group-title="▶ VOD KIDS",Swapped (2026) MalayDub
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Swapped%202026MalayDub-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg" group-title="▶ VOD KIDS",Hoppers (2026)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg" group-title="▶ VOD KIDS",Hoppers (2026)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Hoppers%202026-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/inTKQni4YW8syrfgnXHwzmNeSo4.jpg" group-title="▶ VOD KIDS",Turbo (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/inTKQni4YW8syrfgnXHwzmNeSo4.jpg" group-title="▶ VOD KIDS",Turbo (2013)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/78/Turbo%202013-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/g3Hms6AE174doeGR1gz5zX5sVsv.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets (2016)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/g3Hms6AE174doeGR1gz5zX5sVsv.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets (2016)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/78/The%20Secret%20Life%20of%20Pets%201%202016-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/g3Hms6AE174doeGR1gz5zX5sVsv.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets (2016) MalayDub
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/g3Hms6AE174doeGR1gz5zX5sVsv.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets (2016) MalayDub
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/78/The%20Secret%20Life%20of%20Pets%201%202016MalayDub-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/s9xg4V5EDKiphgIksVJ9gewBM11.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets 2 (2019)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/s9xg4V5EDKiphgIksVJ9gewBM11.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets 2 (2019)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/78/The%20Secret%20Life%20of%20Pets%202%202019-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/s9xg4V5EDKiphgIksVJ9gewBM11.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets 2 (2019) MalayDub
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/s9xg4V5EDKiphgIksVJ9gewBM11.jpg" group-title="▶ VOD KIDS",The Secret Life of Pets 2 (2019) MalayDub
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/78/The%20Secret%20Life%20of%20Pets%202%202019MalayDub-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg" group-title="▶ VOD KIDS",GOAT (2026)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wfuqMlaExcoYiUEvKfVpUTt1v4u.jpg" group-title="▶ VOD KIDS",GOAT (2026)
 https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/Goat%20(2026)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/3eZRgjfFWTpejRvRKyKe1EKgt9s.jpg" group-title="▶ VOD KIDS",Rumble (2021)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/3eZRgjfFWTpejRvRKyKe1EKgt9s.jpg" group-title="▶ VOD KIDS",Rumble (2021)
 https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/Rumble%202021-1-720.mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/iB64vpL3dIObOtMZgX3RqdVdQDc.jpg" group-title="▶ VOD KIDS",Shrek (2001)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/iB64vpL3dIObOtMZgX3RqdVdQDc.jpg" group-title="▶ VOD KIDS",Shrek (2001)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Shrek%201%20(2001)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg" group-title="▶ VOD KIDS",Shrek 2 (2004)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/2yYP0PQjG8zVqturh1BAqu2Tixl.jpg" group-title="▶ VOD KIDS",Shrek 2 (2004)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Shrek%202%20(2004)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/n4SexGGQzI26E269tfpa80MZaGV.jpg" group-title="▶ VOD KIDS",Shrek the Third (2007)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/n4SexGGQzI26E269tfpa80MZaGV.jpg" group-title="▶ VOD KIDS",Shrek the Third (2007)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Shrek%20The%20Third%202007-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg" group-title="▶ VOD KIDS",Shrek Forever After (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6HrfPZtKcGmX2tUWW3cnciZTaSD.jpg" group-title="▶ VOD KIDS",Shrek Forever After (2010)
 https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/74/Shrek%20Forever%20After%202010-1-720.mp4
 
 
@@ -1064,7 +1092,7 @@ https://47227.ohflix.workers.dev/0:/x21/NewVersion/6/Despicable%20Me%202%20(2013
 https://47227.ohflix.workers.dev/0:/x21/NewVersion/6/Despicable%20Me%20(2010)%20malay%20Dubbed%20.mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/nz7i42yhLIJ4ve9JKgM6NthoLHO.jpg" group-title="▶ VOD KIDS",Minions & Monsters (2026)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nz7i42yhLIJ4ve9JKgM6NthoLHO.jpg" group-title="▶ VOD KIDS",Minions & Monsters (2026)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Minions%20and%20Monsters%202026-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wKiOkZTN9lUUUNZLmtnwubZYONg.jpg" group-title="▶ VOD KIDS",Minions The Rise of Gru (2022)
@@ -1078,13 +1106,13 @@ https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Minions%202015-1-720.mp4
 https://47226.ohflix.workers.dev/0:/x11/Random2%20Movies%20Malay%20Sub/Minions%20(2015)%20720p%20Malay%20Hardsub.mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg" group-title="▶ VOD KIDS",Madagascar (2005)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zMpJY5CJKUufG9OTw0In4eAFqPX.jpg" group-title="▶ VOD KIDS",Madagascar (2005)
 https://stream.playcdn.de/playlist/5cce5ef7a00e0ba74587db2f14573e0d/3/480.m3u8?x=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/agRbLOHgN46TQO4YdKR462iR7To.jpg" group-title="▶ VOD KIDS",Madagascar Escape 2 Africa (2008)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/agRbLOHgN46TQO4YdKR462iR7To.jpg" group-title="▶ VOD KIDS",Madagascar Escape 2 Africa (2008)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Madagascar%20Escape%202%20Africa%20(2008)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ekraj4ksvIKeuvQVEevEJkuybZd.jpg" group-title="▶ VOD KIDS",Madagascar 3 Europes Most Wanted (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ekraj4ksvIKeuvQVEevEJkuybZd.jpg" group-title="▶ VOD KIDS",Madagascar 3 Europes Most Wanted (2012)
 https://stream.playcdn.de/playlist/272b4781bf0ae0ba2901422c2f1bc4a5/3/480.m3u8?x=1
 
 
@@ -1097,31 +1125,31 @@ https://47236.ohflix.workers.dev/0:/a67t55yflix/three/KoleksiMalay/43/Mechamato%
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/b9t3w1loraDh7hjdWmpc9ZsaYns.jpg" group-title="▶ VOD KIDS",Lightyear (2022)
 https://47234.ohflix.workers.dev/0:/x35/NewVersion3/baru29/Lightyear%202022ok2.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/bTvHlcqiOjGa3lFtbrTLTM3zasY.jpg" group-title="▶ VOD KIDS",Tarzan (1999)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/bTvHlcqiOjGa3lFtbrTLTM3zasY.jpg" group-title="▶ VOD KIDS",Tarzan (1999)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/11/Tarzan%20(1999)%20BluRay%20Dub%20Malay.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8RSkxOO80btfKjyiC5ZiTaCHIT8.jpg" group-title="▶ VOD KIDS",The Good Dinosaur (2015)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/8RSkxOO80btfKjyiC5ZiTaCHIT8.jpg" group-title="▶ VOD KIDS",The Good Dinosaur (2015)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/11/The%20Good%20Dinosaur%20(2015)%20Malay%20Dubbed.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/jJaRhOk9FaPTIqP8L4NqnOYEXHo.jpg" group-title="▶ VOD KIDS",The Stolen Princess (2018)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/jJaRhOk9FaPTIqP8L4NqnOYEXHo.jpg" group-title="▶ VOD KIDS",The Stolen Princess (2018)
 https://47226.ohflix.workers.dev/0:/x11/Random1%20Movies%20Malay%20Sub/The%20Stolen%20Princess%20Malay%20hardsub.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg" group-title="▶ VOD KIDS",Rio (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg" group-title="▶ VOD KIDS",Rio (2011)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/42/Rio%20(2011).mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg" group-title="▶ VOD KIDS",Rio 2 (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gVNTBrjxh2YRmQFjlaqrNbHVvrd.jpg" group-title="▶ VOD KIDS",Rio 2 (2014)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/42/Rio%202%20(2014).mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg" group-title="▶ VOD KIDS",Epic (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/81cSsWzjTfR3cJSqnTiHwy1eyPK.jpg" group-title="▶ VOD KIDS",Epic (2013)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/71/Epic%20(2013)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg" group-title="▶ VOD KIDS",Brave (2012)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/1XAuDtMWpL0sYSFK0R6EZate2Ux.jpg" group-title="▶ VOD KIDS",Brave (2012)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/71/Brave%20(2012)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg" group-title="▶ VOD KIDS",Mavka The Forest Song (2023)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/eeJjd9JU2Mdj9d7nWRFLWlrcExi.jpg" group-title="▶ VOD KIDS",Mavka The Forest Song (2023)
 https://47236.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/baru38/Mavka%20the%20Forest%20Song%202023-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/nYfa9yK6LlbE9K4U7Ved815RgMM.jpg" group-title="▶ VOD KIDS",TEKKEN: Blood Vengeance (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nYfa9yK6LlbE9K4U7Ved815RgMM.jpg" group-title="▶ VOD KIDS",TEKKEN: Blood Vengeance (2011)
 https://stream.playcdn.de/playlist/1d42f5110d55a284023a93ebfc6134bc/3/480.m3u8
 
 
@@ -1200,42 +1228,42 @@ https://47227.ohflix.workers.dev/0:/x21/Random5%20Movies%20Malay%20Sub/Frozen.II
 https://47227.ohflix.workers.dev/0:/x21/Random5%20Movies%20Malay%20Sub/Frozen.2013.BluRay.720pok.mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg" group-title="▶ VOD KIDS",The Last Naruto the Movie (2014)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/bAQ8O5Uw6FedtlCbJTutenzPVKd.jpg" group-title="▶ VOD KIDS",The Last Naruto the Movie (2014)
 https://47239.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/73/The%20Last%20Naruto%20the%20Movie%20(2014)-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg" group-title="▶ VOD KIDS",WALL·E (2008)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg" group-title="▶ VOD KIDS",WALL·E (2008)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/71/Wall%20-%20E%20(2008)-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qsdjk9oAKSQMWs0Vt5Pyfh6O4GZ.jpg" group-title="▶ VOD KIDS",Turning Red (2022)
 https://47234.ohflix.workers.dev/0:/x35/NewVersion3/27/Turning%20Red%202022.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg" group-title="▶ VOD KIDS",Ratatouille (2007)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/t3vaWRPSf6WjDSamIkKDs1iQWna.jpg" group-title="▶ VOD KIDS",Ratatouille (2007)
 https://47241.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/75/Ratatouille%202007-1-720.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/ym7Kst6a4uodryxqbGOxmewF235.jpg" group-title="▶ VOD KIDS",Tangled (2010)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ym7Kst6a4uodryxqbGOxmewF235.jpg" group-title="▶ VOD KIDS",Tangled (2010)
 https://47227.ohflix.workers.dev/0:/x21/NewVersion/8/Tangled%20(2010)%20Malay%20Dub%20.mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg" group-title="▶ VOD KIDS",Cars (2006)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/2Touk3m5gzsqr1VsvxypdyHY5ci.jpg" group-title="▶ VOD KIDS",Cars (2006)
 https://47229.ohflix.workers.dev/0:/x32/NewVersion/49/Cars%20(2006).mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg" group-title="▶ VOD KIDS",Cars 2 (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/okIz1HyxeVOMzYwwHUjH2pHi74I.jpg" group-title="▶ VOD KIDS",Cars 2 (2011)
 https://47229.ohflix.workers.dev/0:/x32/NewVersion/49/Cars%202%20(2011).mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg" group-title="▶ VOD KIDS",Cars 3 (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zg5RDxvIIAKsucjuU2EZJIHEIvz.jpg" group-title="▶ VOD KIDS",Cars 3 (2017)
 https://47229.ohflix.workers.dev/0:/x32/NewVersion/49/Cars%203%20(2017).mp4
 
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/vRhnslP2gW0QDym7BsMeSuioUfK.jpg" group-title="▶ VOD KIDS",The Smurfs (2011)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vRhnslP2gW0QDym7BsMeSuioUfK.jpg" group-title="▶ VOD KIDS",The Smurfs (2011)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/22/The%20Smurfs%202011.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/tmjvgbEH4BKYFfHmWXjXrHgi8wT.jpg" group-title="▶ VOD KIDS",The Smurfs 2 (2013)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tmjvgbEH4BKYFfHmWXjXrHgi8wT.jpg" group-title="▶ VOD KIDS",The Smurfs 2 (2013)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/22/The%20Smurfs%202%202013.mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/swt9crREg1UcKgg3wGWfoFNlXOz.jpg" group-title="▶ VOD KIDS",Smurfs The Lost Village (2017)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/swt9crREg1UcKgg3wGWfoFNlXOz.jpg" group-title="▶ VOD KIDS",Smurfs The Lost Village (2017)
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/22/Smurfs%20The%20Lost%20Village(2017).mp4
 
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/8o6lkhL32xQJeB52IIG1us5BVey.jpg" group-title="▶ VOD KIDS",Smurfs (2025)
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/8o6lkhL32xQJeB52IIG1us5BVey.jpg" group-title="▶ VOD KIDS",Smurfs (2025)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/baru49/Smurfs%202025-1-720.mp4
 
 
@@ -1260,10 +1288,18 @@ https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/The%20SpongeBob%20Mov
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/xJnOMMsFASxNiFnG7v3TNIQ3ife.jpg" group-title="▶ VOD KIDS",The SpongeBob Movie Search for SquarePants (2025) MalayDub
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/The%20SpongeBob%20Movie%20Search%20for%20SquarePants%202025MalayDub-1-720.mp4
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qnin56Syy5rbG7KCaxWY7SPuy6p.jpg" group-title="▶ VOD KIDS",PAW Patrol The Dino Movie (2026)
+https://pixeldrain.com/api/file/77xPt9NX?download
+
+#EXTINF:-1 type="movie" tvg-name="Paw Patrol: The Movie" tvg-logo="https://vod-poster.astro.com.my/prod/IVP(STB_OTT_STV)_JZVKI_p_IVP_PORT_390x585_87F26_2025815_19191.jpg" group-title="▶ VOD KIDS",PAW Patrol The Movie (2021)
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36 
+#KODIPROP:inputstream.adaptive.license_key=5762aa02d1d6ff61051a2e6a43621510:27eedccc48e7a2000578180392324551
+https://vod-dai-ott-ap.ssai.iris.synamedia.com/tenant/astroprd/vodejitp-asset-playback-b.astro.com.my/v6/default/cmaf-dash-wv/vode/dbe3832a-aef9-57b6-9552-8e74d3e5ec72/default_ott.mpd
 
 #EXTINF:-1 type="movie" tvg-name="Upin & Ipin: Keris Siamang Tunggal" tvg-logo="https://vod-poster.astro.com.my/prod/IVP(STB_OTT_STV)_KULCG_p_IVP_PORT_390x585_92A9A_202679_172830.jpg" group-title="▶ VOD KIDS",Upin & Ipin: Keris Siamang Tunggal
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36 
 #KODIPROP:inputstream.adaptive.license_key=f11366dca7794d10c28265a912710d10:7185932853e48c9642e981c37dc97a65
 https://vod-dai-ott-ap.ssai.iris.synamedia.com/tenant/astroprd/vodejitp-asset-playback-b.astro.com.my/v6/default/cmaf-dash-wv/vode/c512d12b-25be-55a6-93b6-e5a3f8661318/default_dash.mpd
 
@@ -1362,12 +1398,3 @@ https://vod-dai-ott-ap.ssai.iris.synamedia.com/tenant/astroprd/vodejitp-asset-pl
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36 
 #KODIPROP:inputstream.adaptive.license_key=d4ef11c6a492618e467449cb0e181110:6d2ed4cd72a372e16d31d8df12f5d217
 https://vod-dai-ott-ap.ssai.iris.synamedia.com/tenant/astroprd/vodejitp-asset-playback-b.astro.com.my/v6/default/cmaf-dash-wv/vode/3127dad9-80d0-5e8d-8459-b7c18206c7e1/default_ott.mpd
-
-#EXTINF:-1 type="movie" tvg-name="Paw Patrol: The Movie" tvg-logo="https://vod-poster.astro.com.my/prod/IVP(STB_OTT_STV)_JZVKI_p_IVP_PORT_390x585_87F26_2025815_19191.jpg" group-title="▶ VOD KIDS",PAW Patrol The Movie (2021)
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36 
-#KODIPROP:inputstream.adaptive.license_key=5762aa02d1d6ff61051a2e6a43621510:27eedccc48e7a2000578180392324551
-https://vod-dai-ott-ap.ssai.iris.synamedia.com/tenant/astroprd/vodejitp-asset-playback-b.astro.com.my/v6/default/cmaf-dash-wv/vode/dbe3832a-aef9-57b6-9552-8e74d3e5ec72/default_ott.mpd
-
-#EXTINF:-1 type="movie" tvg-logo="https://media.themoviedb.org/t/p/w600_and_h900_face/qnin56Syy5rbG7KCaxWY7SPuy6p.jpg" group-title="▶ VOD KIDS",PAW Patrol The Dino Movie (2026)
-https://pixeldrain.com/api/file/77xPt9NX?download
