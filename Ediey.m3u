@@ -110,7 +110,7 @@ https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=32b2e71761af4641900f87df03c48cb2:974839fd58393a4e16b07d7027b05868
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Salam)/master.mpd?hdntl=st=1796051886~exp=1796141886~acl=/Content/DASH/Live/channel(Salam)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=778d8cdfba7d6747f0150c85191c3080d369877a3c6bb93151f17323085c4ab4
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Salam)/master.mpd?hdntl=st=1796824201~exp=1796914201~acl=/Content/DASH/Live/channel(Salam)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=5c336119737aa89f44b17634951eb94ebe7e3cbef97958575396fdd153dfceb4
 
 #EXTINF:-1 tvg-id="116" tvg-name="Sensasi" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/8F641B7A-CC55-497E-9C73-B1F10ADA7541/0-16x9.png?width=530" group-title="Unifi TV",Sensasi
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -118,7 +118,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Salam)/master.mpd?hdntl=
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6ba270026f0a4b29956ace51335fb1ac:edb6adbe31609226e737e515ba813169
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/master.mpd?hdntl=st=1796051796~exp=1796141796~acl=/Content/DASH/Live/channel(Sensasi)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=891e026265915f302f1f6a5a4d7bcd8d9a9f302c44c269991b6d2092250ebf44
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/master.mpd?hdntl=st=1796824116~exp=1796914116~acl=/Content/DASH/Live/channel(Sensasi)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=b639cdfb407cdcfc55f79fa0150bdd3e8e0a21348b440a2ec6e05a1683365eb1
 
 #EXTINF:-1 tvg-id="118" tvg-name="Inspirasi" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/571B75B0-7857-425F-BB88-9D8E12E7903B/0-16x9.png?width=530" group-title="Unifi TV",Inspirasi
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -126,16 +126,16 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Sensasi)/master.mpd?hdnt
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=94bfaa51ce3c4acfb8a8d5a7229316b6:1bc4bd67943da9eae142af71e31727af
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Inspirasi)/master.mpd?hdntl=st=1796051671~exp=1796141671~acl=/Content/DASH/Live/channel(Inspirasi)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=17aa1bf95c807879e4d2157f1b03fea356236cdecb97368aa6c899f4de598556
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Inspirasi)/master.mpd?hdntl=st=1796824067~exp=1796914067~acl=/Content/DASH/Live/channel(Inspirasi)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=f252e7432e9fc962f70def8c93d4860d826b4f4008f0c64d24173f5a7c1a67f7
 
 #EXTINF:-1 tvg-id="120" tvg-name="DEGUP" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/07A79742-0FA2-4DD8-8F98-929157AE96DF/0-16x9.png?width=530" group-title="Unifi TV",DEGUP
-###KODIPROP:inputstreamaddon=inputstream.adaptive
-###KODIPROP:inputstream.adaptive.manifest_type=mpd
-###KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-###KODIPROP:inputstream.adaptive.license_key=a1623b766e4b48eb88cea29e1c309cc7:c21b36991b29928a80dc0a146beeac90
-###EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-http://tv.cloudcdn.me/live.ts?channelId=133127&uid=10223&deviceMac=00:1A:79:07:07:43
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DEGUP)/master.mpd
+#KODIPROP:inputstreamaddon=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a1623b766e4b48eb88cea29e1c309cc7:c21b36991b29928a80dc0a146beeac90
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
+###http://tv.cloudcdn.me/live.ts?channelId=133127&uid=10223&deviceMac=00:1A:79:07:07:43
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DEGUP)/master.mpd?hdntl=st=1796824153~exp=1796914153~acl=/Content/DASH/Live/channel(DEGUP)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=4d78dcfc08fc0e6292bfe385b9d21fe86b7e102d582320a03bf377feb0588c11
 
 #EXTINF:-1 tvg-id="121" tvg-name="SIAR" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F101B330-8D9C-4670-9DE3-2C53E8866EA0/0-16x9.png?width=530" group-title="Unifi TV",SIAR
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -143,7 +143,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DEGUP)/master.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5489f58c64ad40dba471c8b1c2693e2a:24acd49fa8aa6a5532dd045bab1f53e4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SIAR)/master.mpd?hdntl=st=1796051934~exp=1796141934~acl=/Content/DASH/Live/channel(SIAR)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=db8d20aa82d03a57cc162d17587e768fc475a4717ba5aa2a68f86f95d6d26170
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SIAR)/master.mpd?hdntl=st=1796824252~exp=1796914252~acl=/Content/DASH/Live/channel(SIAR)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=724c857b0701fb0d8ab93f81c2f2b84b87a3757e620d5c04ea6fc117ca0071cf
 
 #EXTINF:-1 tvg-id="128" tvg-name="Dunia Sinema HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/66BD76C5-BEFD-476A-9688-87AFCE8E8526/0-16x9.png?width=530" group-title="Unifi TV",Dunia Sinema HD
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -151,7 +151,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SIAR)/master.mpd?hdntl=s
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=01a17625701e4734b02aa22c8657bd6f:975a483df422455dbc29a1d83ed6f154
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DuniaSin)/master.mpd?hdntl=st=1796052032~exp=1796142032~acl=/Content/DASH/Live/channel(DuniaSin)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=a2e7a0baf5c256a309681a868278f3300e3e43a0b311584509b03077b62b4d16
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DuniaSin)/master.mpd?hdntl=st=1796824291~exp=1796914291~acl=/Content/DASH/Live/channel(DuniaSin)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=b9a3bb77da7a69d6cd4e0b262883ef1fe61712ddc3243ccd09a8149ca9a1efcb
 
 #EXTINF:-1 tvg-id="141" tvg-name="PESONA" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/4BDA018A-6442-4561-85D4-CD8333CA2560/0-16x9.png?width=530" group-title="Unifi TV",Pesona HD
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -159,7 +159,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(DuniaSin)/master.mpd?hdn
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d6a2211cff9545979f6f1a09851fa495:804119b128f5fe51dba371d18b3c70c5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Pesona)/master.mpd?hdntl=st=1796051978~exp=1796141978~acl=/Content/DASH/Live/channel(Pesona)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=69aa0090c4580065cbc0d7c11bbb0ff303d1ea49484fa55cf4e1126c5a9216e4
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Pesona)/master.mpd?hdntl=st=1796824344~exp=1796914344~acl=/Content/DASH/Live/channel(Pesona)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=47e90fc684d6be3c7a4b3e6ce3f36391c2ca62ace79998b38a6239918b187af7
 
 #EXTINF:-1 tvg-id="239" tvg-name="SETI" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D9A91961-CCD2-48BA-A4FD-6EC1ECAF0AFC/0-16x9.png?width=530" group-title="Unifi TV",SETI
 #EXTVLCOPT:http-referrer=https://unifitv.com.my/
@@ -194,7 +194,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(SonyYay)/master.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=7ad888ee5dd6496a8c2c77a6284ff936:718716c435914901d2551930a256974e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBO)/master.mpd?hdntl=st=1796052160~exp=1796142160~acl=/Content/DASH/Live/channel(HBO)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=4de0c3db2fd6c79b17e52f3a2dfa40fac176ce9618ede18d1e06bb3b1848dc13
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBO)/master.mpd?hdntl=st=1796824379~exp=1796914379~acl=/Content/DASH/Live/channel(HBO)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=95a419b49e3d82886a12354f8ca956efeaf02c3d7a0ee24aa330bcf3c3aacaf7
 
 #EXTINF:-1 tvg-id="402" tvg-name="HBO Hits" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/054D31F0-3639-4ADB-AB0D-9B8621E0190D/0-16x9.png?width=530" group-title="Unifi TV",HBO Hits
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -202,7 +202,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBO)/master.mpd?hdntl=st
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=437a4a8dfb314f81883c7894c99e72bf:e95073f71af10f85067c5d8bc509f667
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOH)/master.mpd?hdntl=st=1796052195~exp=1796142195~acl=/Content/DASH/Live/channel(HBOH)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=adb35ca3af3d59d18e78f3ee52798c0be8d6c36e613e2c00aa7d0735aa0cba21
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOH)/master.mpd?hdntl=st=1796824421~exp=1796914421~acl=/Content/DASH/Live/channel(HBOH)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=8a761e85e9e75240bc1c10010c5411f73e07107ea2f8ee790c166f04dce67ba7
 
 #EXTINF:-1 tvg-id="403" tvg-name="HBO Family" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/31780236-3056-4866-AE99-B3C33D65B073/0-16x9.png?width=530" group-title="Unifi TV",HBO Family
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -210,7 +210,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOH)/master.mpd?hdntl=s
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=98e8255fae9b41aebb334645a916c82b:3b631ef06c2782808a6d53ff0e24d9e3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOF)/master.mpd?hdntl=st=1796052240~exp=1796142240~acl=/Content/DASH/Live/channel(HBOF)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=55233a186a5e592433ce5f41ff44f4b32c9a97c309efeb0565f91b64b6a123f7
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOF)/master.mpd?hdntl=st=1796824457~exp=1796914457~acl=/Content/DASH/Live/channel(HBOF)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=d331062a0fc49fb03a814ccd0ad07b38991dc284fd3e13f0cc9d8d74c3154979
 
 #EXTINF:-1 tvg-id="405" tvg-name="Cinemax" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/479F46FE-15C6-498A-92C1-8E583B79E487/0-16x9.png?width=530" group-title="Unifi TV",Cinemax
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -218,7 +218,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(HBOF)/master.mpd?hdntl=s
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=b83391c0f7c64142baa326b101c9f3d4:1ea53c247b115d6c3bb37a4d0485a37c
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Cinemax)/master.mpd?hdntl=st=1796052271~exp=1796142271~acl=/Content/DASH/Live/channel(Cinemax)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=3b52e62bed86dda6629fcb938f58954a746b6085488f3357b44ab4898acf15e7
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Cinemax)/master.mpd?hdntl=st=1796824493~exp=1796914493~acl=/Content/DASH/Live/channel(Cinemax)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=9a673a56be0fc3af8a633c127f04fc6d76341f37c8ba8c495c503a0db9614074
 
 #EXTINF:-1 tvg-id="451" tvg-name="Warner TV HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/7C14DEDF-68C8-447B-B1D7-5CB170AF3CF3/0-16x9.png?width=530" group-title="Unifi TV",Warner TV HD 
 #KODIPROP:inputstream=inputstream.adaptive
@@ -226,7 +226,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Cinemax)/master.mpd?hdnt
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6f4ea7be45af4275a8d76845fb19dba5:b02208ea61a2cdbf5b09440bc3157f04
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(WarnerTV)/master.mpd?hdntl=st=1796052317~exp=1796142317~acl=/Content/DASH/Live/channel(WarnerTV)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=b7881af8177f91db45d1a62c05dd2962d10a303ec507e1dcc1d530560a368e8f
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(WarnerTV)/master.mpd?hdntl=st=1796824532~exp=1796914532~acl=/Content/DASH/Live/channel(WarnerTV)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=76404a61f8dfca93db839b461bcd9fd549b654cfbe330e012893c7ff87331405
 
 #EXTINF:-1 tvg-id="472" tvg-name="Animax" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/D40AFC4A-BD3D-46B2-B1F4-78B483796A2A/0-16x9.png?width=530" group-title="Unifi TV",Animax
 #KODIPROP:inputstream=inputstream.adaptive
@@ -234,7 +234,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(WarnerTV)/master.mpd?hdn
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=4bd30e54571144eb9168a1a7e5915f75:f8cb24e54d555381a326c157b5dfaa59
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Animax)/master.mpd?hdntl=st=1796052355~exp=1796142355~acl=/Content/DASH/Live/channel(Animax)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=5ac17da6f133114eea2ca453b1231c129d3e61c4fc52b206ae105ee4d1a09b5e
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Animax)/master.mpd?hdntl=st=1796824577~exp=1796914577~acl=/Content/DASH/Live/channel(Animax)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=824c8f89e2b5fa3e5e51ad06bce33a47a61023bc09b82155bef7d3b153d62efe
 
 #EXTINF:-1 tvg-id="473" tvg-name="ROCK ENTERTAINMENT" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/3A21C3E7-8514-4978-BEAA-6EE4DAB2C5B8/0-16x9.png?width=530" group-title="Unifi TV",ROCK Entertainment
 #KODIPROP:inputstream=inputstream.adaptive
@@ -242,7 +242,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Animax)/master.mpd?hdntl
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=6bbe30dc7d7949849ba0c4f2abb2a3ff:9eb316564523faecf7d5b2fef8081007
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockEnt)/master.mpd?hdntl=st=1796052397~exp=1796142397~acl=/Content/DASH/Live/channel(RockEnt)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=d4d91f48a5533523dd97cd9d322c23c197ae03218d885dbff37e09b01ccde21d
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockEnt)/master.mpd?hdntl=st=1796824615~exp=1796914615~acl=/Content/DASH/Live/channel(RockEnt)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=483f6b6818a7270b20fbf722717f0fdaa992f69b8b9489207c70e4053559da69
 
 #EXTINF:-1 tvg-id="474" tvg-name="ROCK ACTION" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/1EEE031E-E97D-468E-A503-ECE1F41E3AC0/0-16x9.png?width=530" group-title="Unifi TV",ROCK Action
 #KODIPROP:inputstream=inputstream.adaptive
@@ -250,7 +250,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockEnt)/master.mpd?hdnt
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c64cf911505e42c8aa17869ae51206ba:2f3f5f1c609c1120216d4d72377d1ac2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockAction)/master.mpd?hdntl=st=1796052453~exp=1796142453~acl=/Content/DASH/Live/channel(RockAction)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=75f80f6442b45581801e3a72a52181d877629bcec706bc1f60d152174d786092
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockAction)/master.mpd?hdntl=st=1796824658~exp=1796914658~acl=/Content/DASH/Live/channel(RockAction)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=9132754584c77e89f505214c689524721e63d4d9ff02f56a1b1a5dc450924f24
 
 #EXTINF:-1 tvg-id="550" tvg-name="DreamWorks HD" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/C80E3DCC-64D5-4447-991B-E2E2998E6DEF/0-16x9.png?width=530" group-title="Unifi TV",Dreamworks HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -258,7 +258,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(RockAction)/master.mpd?h
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=e8ce35ed8bc34772abedd63383aa11b7:1d2d76741e825e5c7babf597374b016e
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Dreamworks)/master.mpd?hdntl=st=1796052499~exp=1796142499~acl=/Content/DASH/Live/channel(Dreamworks)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=e7fd960e0abf2d0afe698d003e359de4f752ffe454afe0d65340356694c55306
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Dreamworks)/master.mpd?hdntl=st=1796824698~exp=1796914698~acl=/Content/DASH/Live/channel(Dreamworks)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=97f1249bef6223d3a45afa779236d90371cf1878a34dd85aad60bdb519987e23
 
 #EXTINF:-1 tvg-id="633" tvg-name="Parlimen Malaysia" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/85286732-64A6-4885-B02A-ED0383F4319D/0-16x9.png?width=530" group-title="Unifi TV",Parlimen Malaysia
 #KODIPROP:inputstream=inputstream.adaptive
@@ -274,7 +274,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(parlimen)/master.mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=90c7eb5d66b442a9a591775cc1154bc9:4af842b9ad5315a01d7655b8b502196f
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(unifi1)/master.mpd?hdntl=st=1796052588~exp=1796142588~acl=/Content/DASH/Live/channel(unifi1)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=7e61c2bf2c2c354be3dfb06bea657684604e5435e96f88d000ec1a88feb2ba32
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(unifi1)/master.mpd?hdntl=st=1796823954~exp=1796913954~acl=/Content/DASH/Live/channel(unifi1)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=f7d7e3f5746f0983f897d312e0316ddad9bc4cb64387f209dfe3e85f192eb410
 
 #EXTINF:-1 tvg-id="706" tvg-name="SPOTV" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/75E45C13-621B-44EB-86F1-35C8C3DCB7E1/0-16x9.png?width=530" group-title="Unifi TV",SPOTV
 #KODIPROP:inputstream=inputstream.adaptive
@@ -282,7 +282,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(unifi1)/master.mpd?hdntl
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=5b593bd530f1403a8f3eb9b2cd9236c8:d07c6a7f0b37a4090341e6380ff85060
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV)/master.mpd?hdntl=st=1796052626~exp=1796142626~acl=/Content/DASH/Live/channel(spoTV)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=373d791573ff91b378f204339eb646c17a2976f8dee3743a4f4523dfa8430751
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV)/master.mpd?hdntl=st=1796823927~exp=1796913927~acl=/Content/DASH/Live/channel(spoTV)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=baeb899283dff38bb44917cfdded4d99ad04789d7f34225dccb8e3e8e8d11527
 
 #EXTINF:-1 tvg-id="707" tvg-name="SPOTV2" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/6E16A3C6-3131-4199-B8F2-467F023E14BE/0-16x9.png?width=530" group-title="Unifi TV",SPOTV2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -290,7 +290,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV)/master.mpd?hdntl=
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=1af079fb8e1d43d890c1d804431ad84c:3dc40bc5aaf09af8b1572646a45b1242
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV2)/master.mpd?hdntl=st=1796052665~exp=1796142665~acl=/Content/DASH/Live/channel(spoTV2)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=50652353171bddd75eeb59ad000d0905df3df7fc4288efc3cd49c18b23bcaa85
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV2)/master.mpd?hdntl=st=1796823894~exp=1796913894~acl=/Content/DASH/Live/channel(spoTV2)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=b87ec31f6719077f1571e50b7452737aaea65edced1a3d54941907ed1d507b2b
 
 #EXTINF:-1 tvg-id="708" tvg-name="beIN SPORTS 1" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/A0C43E09-6105-4CD5-9F44-390B57BCA1A5/0-16x9.png?width=530" group-title="Unifi TV",beIN SPORTS 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -298,7 +298,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(spoTV2)/master.mpd?hdntl
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d48b6088253c443eb94d27cb7828f707:e9776141f9e949273a072b0e035070ab
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein1)/master.mpd?hdntl=st=1796052899~exp=1796142899~acl=/Content/DASH/Live/channel(Bein1)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=26e748eb6ea337566b0ea76989596a5db1c46a33b869e53a9884c09248af37b3
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein1)/master.mpd?hdntl=st=1796823867~exp=1796913867~acl=/Content/DASH/Live/channel(Bein1)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=355a24cdedc5707bb8c40a30f0f85040714540e56c89245270a573f4a02e931c
 
 #EXTINF:-1 tvg-id="709" tvg-name="beIN SPORTS 2" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/B6AE264E-3B1A-4E37-B9A2-43D912FC89D7/0-16x9.png?width=530" group-title="Unifi TV",beIN SPORTS 2
 #KODIPROP:inputstream=inputstream.adaptive
@@ -306,7 +306,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein1)/master.mpd?hdntl=
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=efa6ff1acefa43048e8b7adc21d98871:5d0f448b52a92035e3763c4a60275933
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein2)/master.mpd?hdntl=st=1796052828~exp=1796142828~acl=/Content/DASH/Live/channel(Bein2)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=5af28971743a3fae2ad9de387210ecccdbcbb88fa62b0ba526bd145448930962
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein2)/master.mpd?hdntl=st=1796823829~exp=1796913829~acl=/Content/DASH/Live/channel(Bein2)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=e9d51e829174de38466a9162b101274332aa1119a747301c2b89681c7eda7d32
 
 #EXTINF:-1 tvg-id="710" tvg-name="beIN SPORTS 3" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/03E8ED19-B3A5-44F1-9176-4EC1FD68B0A1/0-16x9.png?width=530" group-title="Unifi TV",beIN SPORTS 3
 #KODIPROP:inputstream=inputstream.adaptive
@@ -314,7 +314,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein2)/master.mpd?hdntl=
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=816ee2f7c19f49ed84276f34541b465b:ca764a9973b6123a1112cffd3b32010d
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein3)/master.mpd?hdntl=st=1796052956~exp=1796142956~acl=/Content/DASH/Live/channel(Bein3)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=eac1682643e5927bb7f6f107c158ba4975fdb0dd2b5bffbea73e98eafcb2befa
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein3)/master.mpd?hdntl=st=1796823793~exp=1796913793~acl=/Content/DASH/Live/channel(Bein3)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=1d48f9ce2d85899e046ce92e8187c6d5cd9b8e3f4d43d00046cecb0232ea88e4
 
 #EXTINF:-1 tvg-id="711" tvg-name="beIN SPORTS 4" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/C0FFC072-D51A-4676-B232-F1C06BFA87D1/0-16x9.png?width=530" group-title="Unifi TV",beIN SPORTS 4
 #KODIPROP:inputstream=inputstream.adaptive
@@ -322,7 +322,7 @@ https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein3)/master.mpd?hdntl=
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d561ff976397473e9b456b44cdffcdd2:2b6cff42f7fae7e8bc32f3d5c62dc3c2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:136.0) Gecko/20100101 Firefox/136.0
-https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein4)/master.mpd?hdntl=st=1796053005~exp=1796143005~acl=/Content/DASH/Live/channel(Bein4)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=782f04133d6023938bcbf326bc8d4462c8da0119bc16bf2cfe914a0d734a28ce
+https://ngtv-live-cbj.gcdn.co/Content/DASH/Live/channel(Bein4)/master.mpd?hdntl=st=1796823733~exp=1796913733~acl=/Content/DASH/Live/channel(Bein4)/*~id=P6ovY7dP5GvbrQF8WBlijAA3iCOBwP8mzTtKZYsAv18t0w~hmac=53d25771b0d0d604becfba595bf13b14c78f81774e1fb0b5946bf3b9b31deb3b
 
 
 ################################################################# Sooka #################################################################
