@@ -1,0 +1,230 @@
+#EXTM3U 
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5101
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9747cb0f074483e5e46949db6b96fb10:3ee4350bc09280599c2df65e1869ed18
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5101/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5102
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2cb9e74464744126a406b04bb92070bf:8a6b59d0bf43e1265fceefe321840061
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5102/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5128
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=2f3238142348789ed5a99b9a1bd8e010:438fb62e97278526686d921126343d32
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5128/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5135
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=b7192c458481368dda1ecb65ec945710:03f1c0ae1cec374f3b7d494c7436d3fd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5135/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5150
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"4Ztpf97cWwzwrVBo3hPQqQ","kid":"lPrhfk0V4c0L3HztCW+lEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5150/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5151
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"xqCbHYAdNjHNd9pIZXjd9g","kid":"FgTsETWMbIgQK++Ktb3KEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5151/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5152
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"fHqYI2x9zOQ/EmkZAGC4oA","kid":"1q/iRrPbBn34N/r8BneNEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5152/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5153
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"ocORwepRV1bVJyly1rvXKQ","kid":"ZKjwhJDZHe2J+XfYWHjREA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5153/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5154
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"KI5/icnIcm2IB1Pdr55w7Q","kid":"jLZ7f6NN5hUylHJUMJ1NEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5154/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5155
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"lEmlULfJ0A9aYu4daK4yqA","kid":"hHBZ1HOGcG7uYQBiFw9WEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5155/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5156
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"5-Ykycf6dtgaRiq6ES_EYQ","kid":"xqAScwW04UbBNngRTZQ7EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5156/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5157
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"BiOQh_xFNh-oaQaJFOaV-g","kid":"IfHE6HOxTY1yYo7KuY_oEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5157/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5158
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"Zx8mY2fi7rkHgEFhc5T_aQ","kid":"gSV9aBX0Xadj8FJzwO9TEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5158/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5159
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"N_FcZ2PB1nxFHjpvJMSTvw","kid":"P8gyJ4ZlhHHQ-gLOMRR9EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5159/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5160
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"RNqTXG0HTSkLrw8sQDOaAg","kid":"wb6iO931ahjBnV3mEjAJEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5160/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5161
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"WvRoOYQT-_onBgC8egxrYQ","kid":"1WbrIdUSNlAQujJUUOq6EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5161/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5162
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"0EW-fPL6gddilSoUTigz8g","kid":"_cALzXtyN2G24xAv04-0EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5162/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5163
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"nKN_nkzxYYq5MnCeRN82eg","kid":"NY0MP2kApS3foI7VztJFEA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5163/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5164
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"015ygkXdEdw2L8MHqTAPxw","kid":"gkK7KAUpITjohgiPcDV2EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5164/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5165
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"YOWb2G4uSvElaSLRRlcoyg","kid":"s-Taow4OlX6Am64nHke5EA"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5165/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5167
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=122c84bc130940586c961bae652b3610:1153586a1a453e03402714a299964564
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5167/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5168
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=46f124209392f3db564ade5ecfff1d10:b6485da0ff018c4d758520865c19a598
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5168/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5169
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a9831f0be3ff551ff0b32a64cbd1f10:d87e503fafec0e8400b489bddb45044c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5169/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5177
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={ "keys":[ { "kty":"oct", "k":"sL6GCnhRVKtIuOg6ibXyuQ", "kid":"gw2qvg6P0VlxIUCRrQXnEA" } ], "type":"temporary" }
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5177/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5178
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=12d9a54e458d31975632be17a8dac010:aa6173e8795c9b0b2733df838934817f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5178/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5179
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=58ce03fd70bac9f61eadf9d762ce8e10:9b27d4fac3292cf7cfca3312cb409343
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5179/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5181
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9f12c73a0dacdc10dc8b165c6c769810:8c26845e721b25748d51e37dd0671aa6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5181/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="http://linear-poster.astro.com.my/prod/logo/AstroPremierLeague_2024.png" group-title="Astro",Astro 5182
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=c4e5f5d3111d4b2e410d799fb85cf710:9775001e7993ed073fc3f83bfc59337e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5182/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5183
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=bd73177f7e40014751cb76167bee3c10:45b75b07b7cf3b0f52c8663c2cb51555
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5183/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5185
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=7aba9150a2cd133e302846cdab551510:01d48cea036bd3eb6cef93ed4496d7fd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5185/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5187
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+###KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","k":"C4shb2xjd83gF2iBaseOTw","kid":"Vs8wpOzNaCQdyyr6J7pyEA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key=56cf30a4eccd68241dcb2afa27ba7210:0b8b216f6c6377cde01768816ac78e4f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/136.0.7103.61 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5187/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5601
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e6284c2123706edefc59bb0c0548e10:c5f3d526135aa295d290f76ee6cb7479
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5601/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5602
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=339cbed6dbf4fef81a19d9168feb7910:52a5c7fecad0558e094903fdc8b7cd77
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5602/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5603
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=500b319392940c187ba932a698780710:ebeae1a0c632461ef99d19122e9408e5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5603/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5604
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9c4895263310ac2bdaa9ccff1b654510:81e12ab4c7bb25b2d9f5849c794379de
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5604/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5605
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=19632b63cf668de01b77ded6d7a9af10:d69222bf7b387b1b72a358e0b8db5402
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5605/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5610
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=https://ck-server.aqfadtv.xyz/?username=HishamKamarul&channelid=5610
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5610/default_primary.mpd
+
+#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Astro",Astro 5676
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=89c10c7ef0af145be7d6e88dec090b10:80558606a13a99d2c543872d8899ced0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+https://linearjitp-playback.astro.com.my/dash-wv/linear/5676/default_primary.mpd
