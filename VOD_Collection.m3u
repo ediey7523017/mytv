@@ -4,6 +4,15 @@
 ####################################################### ▶ VOD FILM SERIES ###########################################################
 #EXTINF:-1 group-logo="https://a07ebce51a.cbaul-cdnwnd.com/b32278cddf76a3d6d63ac4849050a681/200000030-42e1443df4/film-series-logo-9.jpg"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg" group-title="▶ VOD FILM SERIES",Dune (2021)
+https://stream.playcdn.de/playlist/91e6b8191a1a679eb7ba52c7b3c460e1/5/480.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/uOYAbN3F5n3ne8TzWjzVEvQ7XGX.jpg" group-title="▶ VOD FILM SERIES",Dune Part Two (2024)
+https://stream.playcdn.de/playlist/5d782feb26dbcef0674519cefa3ecbc9/4/480.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wuUe5BjmS0nJnw1n6pBbTtYFXCZ.jpg" group-title="▶ VOD FILM SERIES",Dune Part Three (2026)
+
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/3OXiTjU30gWtqxmx4BU9RVp2OTv.jpg" group-title="▶ VOD FILM SERIES",One Shot (2021)
 https://47236.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/baru38/One%20Shot%202021-1-720.mp4
 
