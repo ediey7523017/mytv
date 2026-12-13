@@ -8,95 +8,95 @@
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="TV1.rtm" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/tv1_Trans.png" group-title="RTM Klik",TV1
+#EXTINF:-1 tvg-id="1.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/tv1_Trans.png" group-title="RTM Klik",TV1
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/tv1/DASH/tv1.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="TV2.rtm" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/tv2_Trans.png" group-title="RTM Klik",TV2
+#EXTINF:-1 tvg-id="2.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/tv2_Trans.png" group-title="RTM Klik",TV2
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/tv2/DASH/tv2.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Berita RTM.rtm" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/Berita_Trans.png" group-title="RTM Klik",Berita RTM
-https://d25tgymtnqzu8s.cloudfront.net/live/media0/berita/DASH/berita.mpd
-
-#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Okey.rtm" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/okey_Trans.png" group-title="RTM Klik",TV Okey
+#EXTINF:-1 tvg-id="3.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/okey_Trans.png" group-title="RTM Klik",TV Okey
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/okey1/DASH/okey1.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Sukan RTM.rtm" tvg-logo="https://i.ibb.co/5hmZPbKP/RTM-Sukan-Plus-2026.webp" group-title="RTM Klik",Sukan+
+#EXTINF:-1 tvg-id="4.RTMKlik" tvg-logo="https://i.ibb.co/5hmZPbKP/RTM-Sukan-Plus-2026.webp" group-title="RTM Klik",Sukan+
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/sukan/DASH/sukan.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="RTM World.rtm" tvg-logo="https://i.ibb.co/rK9mMnCC/rtmworld.png" group-title="RTM Klik",RTM World
+#EXTINF:-1 tvg-id="7.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/110x0/live_channel/Berita_Trans.png" group-title="RTM Klik",Berita RTM
+https://d25tgymtnqzu8s.cloudfront.net/live/media0/berita/DASH/berita.mpd
+
+#EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+#EXTINF:-1 tvg-id="61.RTMKlik" tvg-logo="https://i.ibb.co/rK9mMnCC/rtmworld.png" group-title="RTM Klik",RTM World
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/world/DASH/world.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Dewan Rakyat.rtm" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/PDR_Trans.png" group-title="RTM Klik",Dewan Rakyat
+#EXTINF:-1 tvg-id="9.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/PDR_Trans.png" group-title="RTM Klik",Dewan Rakyat
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/rakyat/DASH/rakyat.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Dewan Negara.rtm" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/PDN_Trans.png" group-title="RTM Klik",Dewan Negara
+#EXTINF:-1 tvg-id="10.RTMKlik" tvg-logo="https://rtm-images.glueapi.io/320x0/live_channel/PDN_Trans.png" group-title="RTM Klik",Dewan Negara
 https://d25tgymtnqzu8s.cloudfront.net/live/media0/negara/DASH/negara.mpd
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Snap.rtm" tvg-logo="https://i.ibb.co/NdTzXHHL/SNAP-CHANNEL.png" group-title="RTM Klik",RTM Snap
+#EXTINF:-1 tvg-id="84.RTMKlik" tvg-logo="https://i.ibb.co/NdTzXHHL/SNAP-CHANNEL.png" group-title="RTM Klik",RTM Snap
 https://d1sq2slp9afh7o.cloudfront.net/smil:snap/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Lead.rtm" tvg-logo="https://i.ibb.co/nMTKGhFL/LEAD-CHANNEL.png" group-title="RTM Klik",RTM Lead
+#EXTINF:-1 tvg-id="81.RTMKlik" tvg-logo="https://i.ibb.co/nMTKGhFL/LEAD-CHANNEL.png" group-title="RTM Klik",RTM Lead
 https://d1sq2slp9afh7o.cloudfront.net/smil:lead/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Apetito.rtm" tvg-logo="https://i.ibb.co/zTqC2v5n/APETITO-CHANNEL.png" group-title="RTM Klik",RTM Apetito
+#EXTINF:-1 tvg-id="85.RTMKlik" tvg-logo="https://i.ibb.co/zTqC2v5n/APETITO-CHANNEL.png" group-title="RTM Klik",RTM Apetito
 https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Fitrah.rtm" tvg-logo="https://i.ibb.co/MyJr691D/FITRAH-CHANNEL.png" group-title="RTM Klik",RTM Fitrah
+#EXTINF:-1 tvg-id="89.RTMKlik" tvg-logo="https://i.ibb.co/MyJr691D/FITRAH-CHANNEL.png" group-title="RTM Klik",RTM Fitrah
 https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="JR..rtm" tvg-logo="https://i.ibb.co/1tsThQWk/JR-CHANNEL.png" group-title="RTM Klik",RTM Junior
+#EXTINF:-1 tvg-id="83.RTMKlik" tvg-logo="https://i.ibb.co/1tsThQWk/JR-CHANNEL.png" group-title="RTM Klik",RTM Junior
 https://d1sq2slp9afh7o.cloudfront.net/smil:jr/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="ROLL.rtm" tvg-logo="https://i.ibb.co/mV5KGGM3/ROLL-CHANNEL.png" group-title="RTM Klik",RTM Roll
+#EXTINF:-1 tvg-id="70.RTMKlik" tvg-logo="https://i.ibb.co/mV5KGGM3/ROLL-CHANNEL.png" group-title="RTM Klik",RTM Roll
 https://d1sq2slp9afh7o.cloudfront.net/smil:roll/playlist.m3u8
 
 #EXTVLCOPT:http-referrer=https://rtmklik.rtm.gov.my/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-#EXTINF:-1 tvg-id="Aura.rtm" tvg-logo="https://i.ibb.co/35WqBVxk/AURA-CHANNEL.png" group-title="RTM Klik",RTM Aura
+#EXTINF:-1 tvg-id="88.RTMKlik" tvg-logo="https://i.ibb.co/35WqBVxk/AURA-CHANNEL.png" group-title="RTM Klik",RTM Aura
 https://d1sq2slp9afh7o.cloudfront.net/smil:aura/playlist.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#EXTINF:-1 tvg-id="FIFA.tonton" tvg-logo="https://headend-api.tonton.com.my/v600/imageHelper.php?id=6576795:378:CHANNEL:IMAGE:png&w=400" group-title="RTM Klik",FIFA+
+#EXTINF:-1 tvg-id="FIFA+" tvg-logo="https://headend-api.tonton.com.my/v600/imageHelper.php?id=6576795:378:CHANNEL:IMAGE:png&w=400" group-title="RTM Klik",FIFA+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 
@@ -857,6 +857,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/9983/default_primary.mpd
 #EXTINF:-1 tvg-id="astro428" group-title="Asian Favorites" tvg-logo="http://linear-poster.astro.com.my/prod/logo/NHK_World_v1.png",398 NHK World Premium
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5018/default_primary.mpd
 
+
 #EXTINF:-1 tvg-id="NHK" tvg-logo="https://poster.starhubgo.com/Linear_channels2/812_1920x1080_HTV.png?w=272" group-title="Asian Favorites",NHK World-Japan
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://nhk.lls.pbs.org/index.m3u8
@@ -922,7 +923,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5144/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_primary.mpd
 
-==============================================================================================================================
+
 #EXTINF:-1 tvg-id="HBOHD.sg" tvg-logo="http://linear-poster.astro.com.my/prod/logo/HBO_v1.png" group-title="Movies",HBO
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34433
@@ -956,7 +957,7 @@ https://caonima.898757.xyz/l/R1UffU1eCG8IgQw36079EIJGKeLVzZ40bfEGM9HXKEB9_OnZBAo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34353
 
-#EXTINF:-1 tvg-id="HBOSignatureHD.sg" tvg-logo="https://poster.starhubgo.com/Linear_channels2/603_1920x1080_HTV.png?w=272" group-title="Movies",HBO Signature Feed 2
+#EXTINF:-1 tvg-id="HBOSignatureHD.sg" tvg-logo="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_633/Logo?w=272" group-title="Movies",HBO Signature Feed 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43
 
@@ -981,6 +982,10 @@ http://aflaxtv.xyz:8080/F33848/cbd9779b/264773
 #EXTINF:-1 tvg-id="GALAXY PREMIUM" tvg-logo="https://www.visionplus.id/images/repository/616/616-LOGO-m.png" group-title="Movies",Galaxy Premium
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://aflaxtv.xyz:8080/F33848/cbd9779b/264774
+
+#EXTINF:-1 tvg-id="SONYMAX.sg" tvg-logo="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_618/Logo?w=272" group-title="Movies",SONY MAX
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+http://tv.cloudcdn.me/live.ts?channelId=93753&uid=10223&deviceMac=00:1A:79:07:07:43
 
 #EXTINF:-1 tvg-id="Zee Bioskop" tvg-logo="https://www.visionplus.id/images/repository/277/410277-LOGO-m.png" group-title="Movies",Z Bioskop
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
@@ -1236,10 +1241,8 @@ http://tv.cloudcdn.me/live.ts?channelId=93752&uid=10223&deviceMac=00:1A:79:07:07
 http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34336
 
 ###EXTINF:-1 tvg-id="Dream Works" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Dreamworks_190x80_TV-Guide.png" group-title="Kids",Dreamworks
-###EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 
 ###EXTINF:-1 tvg-id="Cbeebies" tvg-logo="https://linear-poster.astro.com.my/prod/logo/CBeebies_V1.png" group-title="Kids",CBeebies
-###EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 
 
 ################################################################# Variety ################################################################
@@ -1546,66 +1549,6 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/5140/default_primary.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 https://linearjitp-playback.astro.com.my/dash-wv/linear/5117/default_primary.mpd
 
-#EXTINF:-1 tvg-id="" group-title="Sports" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png",Astro 5101
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9747cb0f074483e5e46949db6b96fb10:3ee4350bc09280599c2df65e1869ed18
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5101/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" group-title="Sports" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png",Astro 5102
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2cb9e74464744126a406b04bb92070bf:8a6b59d0bf43e1265fceefe321840061
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5102/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" group-title="Sports" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png",Astro 5128
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=2f3238142348789ed5a99b9a1bd8e010:438fb62e97278526686d921126343d32
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5128/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Sports",Astro 5601
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=3e6284c2123706edefc59bb0c0548e10:c5f3d526135aa295d290f76ee6cb7479
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5601/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Sports",Astro 5602
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=339cbed6dbf4fef81a19d9168feb7910:52a5c7fecad0558e094903fdc8b7cd77
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5602/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Sports",Astro 5603
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=500b319392940c187ba932a698780710:ebeae1a0c632461ef99d19122e9408e5
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5603/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Sports",Astro 5604
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9c4895263310ac2bdaa9ccff1b654510:81e12ab4c7bb25b2d9f5849c794379de
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5604/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png" group-title="Sports",Astro 5605
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=19632b63cf668de01b77ded6d7a9af10:d69222bf7b387b1b72a358e0b8db5402
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5605/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" group-title="Sports" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png",Astro 5610
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://ck-server.aqfadtv.xyz/?username=HishamKamarul&channelid=5610
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; UltraBox Build/TP1A.220624.014; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5610/default_primary.mpd
-
-#EXTINF:-1 tvg-id="" group-title="Sports" tvg-logo="https://astrogo.astro.com.my/staticFiles/images/icons/astroLogoNew.png",Astro 5676
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=89c10c7ef0af145be7d6e88dec090b10:80558606a13a99d2c543872d8899ced0
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linearjitp-playback.astro.com.my/dash-wv/linear/5676/default_primary.mpd
-
 #EXTINF:-1 tvg-id="701" group-title="Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/UnifiSports2023.png",836 Unifi Sports
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
 http://4kgood.org:80/live/02928783542314069898/e7ur9j3aha/1163984.ts
@@ -1781,20 +1724,20 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/143/default_primary.mpd
 
 ###############################################################Radio###################################################################
 
-#EXTINF:-1 tvg-id="203.ManaTV" group-title="Radio" radio="true" tvg-logo="https://cdn.starmediagroup.my/wp-content/uploads/2015/04/14192130/OurBrands_Suria.png",Suria FM 
-https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC
-
 #EXTINF:-1 tvg-id="201.ManaTV" group-title="Radio" radio="true" tvg-logo="https://assets.hotfm.com.my/2020/04/logo_hotfm_500x500.png",Hot FM
 https://stream.rcs.revma.com/drakdf8mtd3vv
-
-#EXTINF:-1 tvg-id="211.ManaTV" group-title="Radio" radio="true" tvg-logo="https://pictr.com/images/2024/05/17/xP9m61.jpg",Kool FM
-https://stream.rcs.revma.com/3930238mtd3vv
 
 #EXTINF:-1 tvg-id="202.ManaTV" group-title="Radio" radio="true" tvg-logo="https://pwaimg.listenlive.co/FLYFM_992391_config_station_logo_image_1408891150.png",Fly FM
 https://stream.rcs.revma.com/q17aka9mtd3vv
 
-#EXTINF:-1 tvg-id="210.ManaTV" group-title="Radio" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e3/Eight_FM_2023.svg",8FM
-https://stream.rcs.revma.com/qp0xrd9mtd3vv
+#EXTINF:-1 tvg-id="203.ManaTV" group-title="Radio" radio="true" tvg-logo="https://cdn.starmediagroup.my/wp-content/uploads/2015/04/14192130/OurBrands_Suria.png",Suria FM 
+https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC
+
+#EXTINF:-1 tvg-id="204.ManaTV" group-title="Radio" tvg-logo="https://i.ibb.co/Gk429L1/logo-t.png",RAKITA FM
+https://23683.live.streamtheworld.com/RAKITAAAC.aac
+
+#EXTINF:-1 tvg-id="205.ManaTV" group-title="Radio" radio="true" radio="true" tvg-logo="https://pictr.com/images/2023/02/26/E1sUo5.md.png",MANIS FM
+https://stream.rcs.revma.com/nzgauqq1v7zuv
 
 #EXTINF:-1 tvg-id="206.ManaTV" group-title="Radio" radio="true" tvg-logo="https://i.ibb.co/Ms7nftD/MolekFM.png",Molek FM
 https://stream.rcs.revma.com/z56xa78mtd3vv
@@ -1802,14 +1745,20 @@ https://stream.rcs.revma.com/z56xa78mtd3vv
 #EXTINF:-1 tvg-id="207.ManaTV" group-title="Radio" radio="true" radio="true" tvg-logo="https://pictr.com/images/2023/02/26/E1smsv.png",BEST FM
 https://stream.rcs.revma.com/h34x4kgg9hhvv
 
-#EXTINF:-1 tvg-id="205.ManaTV" group-title="Radio" radio="true" radio="true" tvg-logo="https://pictr.com/images/2023/02/26/E1sUo5.md.png",MANIS FM
-https://stream.rcs.revma.com/nzgauqq1v7zuv
-
 #EXTINF:-1 tvg-id="208.ManaTV" group-title="Radio" radio="true" tvg-logo="https://telegra.ph/file/3bd2712a70950607fa779.png",IKIM FM
 https://n05-us1.rcs.revma.com/kz3pdu9wz2nwv/5_2pr9idyys32r02/playlist.m3u8
 
-#EXTINF:-1 tvg-id="204.ManaTV" group-title="Radio" tvg-logo="https://i.ibb.co/Gk429L1/logo-t.png",RAKITA FM
-https://23683.live.streamtheworld.com/RAKITAAAC.aac
+#EXTINF:-1 tvg-id="209.ManaTV" group-title="Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/988_Logo_-_Transparent.png",988 FM
+http://28093.live.streamtheworld.com/988_FM_SC
+
+#EXTINF:-1 tvg-id="210.ManaTV" group-title="Radio" radio="true" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e3/Eight_FM_2023.svg",8FM
+https://stream.rcs.revma.com/qp0xrd9mtd3vv
+
+#EXTINF:-1 tvg-id="211.ManaTV" group-title="Radio" radio="true" tvg-logo="https://pictr.com/images/2024/05/17/xP9m61.jpg",Kool FM
+https://stream.rcs.revma.com/3930238mtd3vv
+
+#EXTINF:-1 tvg-id="0.ManaTV" group-title="Radio" radio="true" tvg-logo="https://travel-fm.com/travel-fm-logo-20260729.png",Travel FM Malaysia
+https://radio.travel-fm.com/live
 
 #EXTINF:-1 tvg-id="701.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/NASIONAL_FM.png",Nasional FM
 https://28103.live.streamtheworld.com/NASIONAL_FMAAC.aac
@@ -1817,117 +1766,110 @@ https://28103.live.streamtheworld.com/NASIONAL_FMAAC.aac
 #EXTINF:-1 tvg-id="702.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/TRAXX_FM.png",Traxx FM
 https://22273.live.streamtheworld.com/TRAXX_FMAAC.aac
 
-#EXTINF:-1 tvg-id="704.ManaTV" group-title="Radio" radio="true" tvg-logo="http://rtm-images.glueapi.io/400x300/radio-asset/AI_FM.png",AI FM 
-https://28093.live.streamtheworld.com/AI_FMAAC.aac
-
 #EXTINF:-1 tvg-id="703.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MINNAL_FM.png",MINNAL FM 
 https://28093.live.streamtheworld.com/MINNAL_FMAAC.aac
 
-#EXTINF:-1 tvg-id="706.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SALAM_FM_RTMKLIK_REV.png",Radio Asyik
-https://22273.live.streamtheworld.com/ASYIK_FMAAC.aac
+#EXTINF:-1 tvg-id="704.ManaTV" group-title="Radio" radio="true" tvg-logo="http://rtm-images.glueapi.io/400x300/radio-asset/AI_FM.png",AI FM 
+https://28093.live.streamtheworld.com/AI_FMAAC.aac
 
 #EXTINF:-1 tvg-id="705.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RADIO_KLASIK.png",Radio Klasik
 https://28103.live.streamtheworld.com/RADIO_KLASIKAAC.aac
 
-#EXTINF:-1 tvg-id="0.ManaTV" group-title="Radio" radio="true" tvg-logo="https://travel-fm.com/travel-fm-logo-20260729.png",Travel FM Malaysia
-https://radio.travel-fm.com/live
+#EXTINF:-1 tvg-id="706.ManaTV" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SALAM_FM_RTMKLIK_REV.png",Radio Asyik
+https://22273.live.streamtheworld.com/ASYIK_FMAAC.aac
 
-#EXTINF:-1 tvg-id="711.ManaTV" group-title="Radio" radio="true" tvg-logo="https://7d8zpfv0fh.tenbytecdn.com/web-assets/images/channels/97320e8a-8443-49d1-b47d-144aec29794d/banner.png",Bernama Radio
-https://cuwf8jayq1.tenbytecdn.com/radio/bernamaradio/chunks.m3u8
+###EXTINF:-1 tvg-id="711.ManaTV" group-title="Radio" radio="true" tvg-logo="",Bernama Radio
 
-#EXTINF:-1 tvg-id="Radio Bisnes.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RADIOBISNES.png",Radio Bisnes
+#EXTINF:-1 tvg-id="93.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RADIOBISNES.png",Radio Bisnes
 https://22283.live.streamtheworld.com/RADIOBISNESAAC.aac
 
-#EXTINF:-1 tvg-id="Radio Muzik.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MUZIKFM.png",Radio Musik
+#EXTINF:-1 tvg-id="92.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MUZIKFM.png",Radio Musik
 https://22243.live.streamtheworld.com/MUZIKFMAAC.aac
-
-#EXTINF:-1 tvg-id="209.ManaTV" group-title="Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/988_Logo_-_Transparent.png",988 FM
-http://28093.live.streamtheworld.com/988_FM_SC
 
 ########################################################### Radio Negeri ######################################################
 
-#EXTINF:-1 tvg-id="Selangor FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SELANGOR_FM.png",Selangor FM
+#EXTINF:-1 tvg-id="24.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SELANGOR_FM.png",Selangor FM
 https://28163.live.streamtheworld.com/SELANGOR_FMAAC.aac
 
-#EXTINF:-1 tvg-id="KL FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/KL_FM.png",KL FM
-https://28103.live.streamtheworld.com/KL_FMAAC.aac
+#EXTINF:-1 tvg-id="25.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SABAH_VFM.png",SabahV FM
+https://22273.live.streamtheworld.com/SABAH_VFMAAC.aac
 
-#EXTINF:-1 tvg-id="Kelantan FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/KELANTAN_FM.png",Kelantan FM
-https://22243.live.streamtheworld.com/KELANTAN_FMAAC.aac
+#EXTINF:-1 tvg-id="26.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SARAWAK_FM.png",Sarawak FM
+https://22273.live.streamtheworld.com/SARAWAK_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Terengganu FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/TERENGGANU_FM.png",Terengganu FM
-https://22243.live.streamtheworld.com/TERENGGANU_FMAAC.aac
+#EXTINF:-1 tvg-id="27.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LABUAN_FM.png",Labuan FM
+https://28093.live.streamtheworld.com/LABUAN_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Pahang FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/PAHANG_FM.png",Pahang FM
-https://22243.live.streamtheworld.com/PAHANG_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Johor FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/JOHOR_FM.png",Johor FM
-https://22243.live.streamtheworld.com/JOHOR_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Negeri FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/NEGERI_FM.png",Negeri Sembilan FM
-https://22243.live.streamtheworld.com/NEGERI_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Melaka FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MELAKA_FM.png",Melaka FM
-https://22243.live.streamtheworld.com/MELAKA_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Kedah FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/KEDAH_FM.png",Kedah FM
+#EXTINF:-1 tvg-id="28.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/KEDAH_FM.png",Kedah FM
 https://22243.live.streamtheworld.com/KEDAH_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Perak FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/PERAK_FM.png",Perak FM
+#EXTINF:-1 tvg-id="29.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/KL_FM.png",KL FM
+https://28103.live.streamtheworld.com/KL_FMAAC.aac
+
+#EXTINF:-1 tvg-id="30.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/KELANTAN_FM.png",Kelantan FM
+https://22243.live.streamtheworld.com/KELANTAN_FMAAC.aac
+
+#EXTINF:-1 tvg-id="31.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/TERENGGANU_FM.png",Terengganu FM
+https://22243.live.streamtheworld.com/TERENGGANU_FMAAC.aac
+
+#EXTINF:-1 tvg-id="32.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/PAHANG_FM.png",Pahang FM
+https://22243.live.streamtheworld.com/PAHANG_FMAAC.aac
+
+#EXTINF:-1 tvg-id="33.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/JOHOR_FM.png",Johor FM
+https://22243.live.streamtheworld.com/JOHOR_FMAAC.aac
+
+#EXTINF:-1 tvg-id="35.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/NEGERI_FM.png",Negeri FM
+https://22243.live.streamtheworld.com/NEGERI_FMAAC.aac
+
+#EXTINF:-1 tvg-id="36.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/PERAK_FM.png",Perak FM
 https://22243.live.streamtheworld.com/PERAK_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Mutiara FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/MUTIARA_FM.png",Mutiara FM
+#EXTINF:-1 tvg-id="37.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/MUTIARA_FM.png",Mutiara FM
 https://22243.live.streamtheworld.com/MUTIARA_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Perlis FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/PERLIS_FM.png",Perlis FM
+#EXTINF:-1 tvg-id="38.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/420x0/radio-asset/PERLIS_FM.png",Perlis FM
 https://22243.live.streamtheworld.com/PERLIS_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Sabah FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SABAH_FM.png",Sabah FM
+#EXTINF:-1 tvg-id="39.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MELAKA_FM.png",Melaka FM
+https://22243.live.streamtheworld.com/MELAKA_FMAAC.aac
+
+#EXTINF:-1 tvg-id="40.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SABAH_FM.png",Sabah FM
 https://22273.live.streamtheworld.com/SABAH_FMAAC.aac
 
 ########################################################## Radio Tempatan #####################################################
 
-#EXTINF:-1 tvg-id="Langkawi FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LANGKAWI_FM.png",Langkawi FM
-https://28103.live.streamtheworld.com/LANGKAWI_FMAAC.aac
-
-#EXTINF:-1 tvg-id="SabahV FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SABAH_VFM.png",SabahV FM
-https://22273.live.streamtheworld.com/SABAH_VFMAAC.aac
-
-#EXTINF:-1 tvg-id="Keningau FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/KENINGAU_FM.png",Keningau FM
-https://28103.live.streamtheworld.com/KENINGAU_FMAAC
-
-#EXTINF:-1 tvg-id="Sandakan FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SANDAKAN_FM.png",Sandakan FM
-https://22273.live.streamtheworld.com/SANDAKAN_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Tawau FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/TAWAU_FM.png",Tawau FM
-https://28103.live.streamtheworld.com/TAWAU_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Labuan FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LABUAN_FM.png",Labuan FM
-https://28093.live.streamtheworld.com/LABUAN_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Wai FM Iban.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/WAI_FM_IBAN.png",Wai FM
-https://28153.live.streamtheworld.com/WAI_FM_IBANAAC.aac
-
-#EXTINF:-1 tvg-id="Wai FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/WAI_FM_BK.png",WAIBK FM
+#EXTINF:-1 tvg-id="41.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/WAI_FM_BK.png",WAIBK FM
 https://28103.live.streamtheworld.com/WAI_FM_BKAAC.aac
 
-#EXTINF:-1 tvg-id="Red FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RED_FM.png",Red FM
+#EXTINF:-1 tvg-id="42.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/RED_FM.png",Red FM
 https://28103.live.streamtheworld.com/RED_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Limbang FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LIMBANG.png",Limbang FM
+#EXTINF:-1 tvg-id="43.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LANGKAWI_FM.png",Langkawi FM
+https://28103.live.streamtheworld.com/LANGKAWI_FMAAC.aac
+
+#EXTINF:-1 tvg-id="44.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/LIMBANG.png",Limbang FM
 https://28163.live.streamtheworld.com/LIMBANGAAC.aac
 
-#EXTINF:-1 tvg-id="Miri FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MIRI_FM.png",Miri FM
+#EXTINF:-1 tvg-id="45.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/MIRI_FM.png",Miri FM
 https://28163.live.streamtheworld.com/MIRI_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Sibu FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SIBU_FM.png",Sibu FM
-https://28163.live.streamtheworld.com/SIBU_FMAAC.aac
-
-#EXTINF:-1 tvg-id="Sri Aman FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SRIAMAN_FM.png",Sri Aman FM
+#EXTINF:-1 tvg-id="46.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SRIAMAN_FM.png",Sri Aman FM
 https://28163.live.streamtheworld.com/SRIAMAN_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Bintulu FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/BINTULU_FM.png",Bintulu FM
+#EXTINF:-1 tvg-id="47.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/BINTULU_FM.png",Bintulu FM
 https://28103.live.streamtheworld.com/BINTULU_FMAAC.aac
 
-#EXTINF:-1 tvg-id="Sarawak FM.rtm" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SARAWAK_FM.png",Sarawak FM
-https://22273.live.streamtheworld.com/SARAWAK_FMAAC.aac
+#EXTINF:-1 tvg-id="48.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SIBU_FM.png",Sibu FM
+https://28163.live.streamtheworld.com/SIBU_FMAAC.aac
+
+#EXTINF:-1 tvg-id="49.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/SANDAKAN_FM.png",Sandakan FM
+https://22273.live.streamtheworld.com/SANDAKAN_FMAAC.aac
+
+#EXTINF:-1 tvg-id="50.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/TAWAU_FM.png",Tawau FM
+https://28103.live.streamtheworld.com/TAWAU_FMAAC.aac
+
+#EXTINF:-1 tvg-id="51.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/KENINGAU_FM.png",Keningau FM
+https://28103.live.streamtheworld.com/KENINGAU_FMAAC
+
+#EXTINF:-1 tvg-id="52.RTMKlik" group-title="Radio" radio="true" tvg-logo="https://rtm-images.glueapi.io/400x300/radio-asset/WAI_FM_IBAN.png",Wai FM
+https://28153.live.streamtheworld.com/WAI_FM_IBANAAC.aac
