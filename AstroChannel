@@ -1,209 +1,205 @@
 #EXTM3U
 
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-#EXTINF:-1 tvg-id="Zee Bioskop" tvg-logo="https://www.visionplus.id/images/repository/277/410277-LOGO-m.png" group-title="Movies",Z Bioskop
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",501
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-https://linier-rcti.rctiplus.id/live/web/thrill/index.m3u8
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34501
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",301
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",502
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34301
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34502
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",302
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",503
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34302
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34503
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",303
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",504
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34303
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34504
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",304
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",505
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34304
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34505
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",305
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",506
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34305
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34506
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",306
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",507
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34306
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34507
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",307
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",508
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34307
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34508
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",308
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",509
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34308
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34509
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",309
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",510
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34309
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34510
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",310
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",511
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34310
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34511
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",311
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",512
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34311
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34512
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",312
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",513
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34312
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34513
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",313
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",514
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34313
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34514
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",314
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",515
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34314
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34515
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",315
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",516
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34315
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34516
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",316
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",517
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34316
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34517
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",317
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",518
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34317
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34518
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",318
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",519
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34318
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34519
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",319
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",520
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34319
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34520
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",320
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",521
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34320
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34521
 
-
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",321
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",522
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34321
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34522
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",322
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",523
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34322
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34523
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",323
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",524
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34323
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34524
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",324
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",525
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34324
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34525
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",325
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",526
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34325
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34526
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",326
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",527
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34326
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34527
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",327
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",528
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34327
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34528
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",328
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",529
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34328
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34529
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",329
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",530
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34329
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34530
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",330
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",531
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34330
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34531
 
-
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",331
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",532
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34331
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34532
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",332
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",533
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34332
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34533
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",333
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",534
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34333
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34534
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",334
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",535
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34334
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34535
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",335
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",536
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34335
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34536
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",336
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",537
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34336
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34537
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",337
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",538
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34337
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34538
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",338
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",539
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34338
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34539
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",339
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",540
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34339
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34540
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",340
+
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",541
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34340
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34541
 
-
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",341
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",542
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34341
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34542
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",342
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",543
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34342
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34543
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",343
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",544
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34343
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34544
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",344
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",545
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34344
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34545
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",345
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",546
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34345
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34546
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",346
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",547
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34346
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34547
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",347
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",548
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34347
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34548
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",348
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",549
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34348
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34549
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",349
+#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",550
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34349
+http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34550
 
-#EXTINF:-1 tvg-id="" tvg-logo="" group-title="Movies",350
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
-http://31.43.191.125:8080/VIP011271736758320301/7e83554f9796/34350
