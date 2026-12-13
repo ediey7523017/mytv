@@ -4,6 +4,9 @@
 ##############################################################▶ VOD BOLLYWOOD##########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyjLN1NOXIlftGVyWkzhF5Pp_kjAJf_zfvkqUv4XRxw&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6hnz23BtyAo0vuMOcYUoTejL953.jpg" group-title="▶ VOD BOLLYWOOD",Prahaar The Untold Story of Ujjwal Nikam (2026)
+https://stream.playcdn.de/playlist/43967c9204e0e799f9af123b32a853b8/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zSRlij0VRLLpK12iKK4bUFdA2R2.jpg" group-title="▶ VOD BOLLYWOOD",Cult (2026)
 https://pixeldrain.com/api/file/gVnzqxqd?download
 
@@ -1466,7 +1469,7 @@ https://47247.ohflix.workers.dev/0:/x41/NewVersion5/tamil43/Badrinath%20Ki%20Dul
 https://47228.ohflix.workers.dev/0:/x32/NewVersion/43-1/Bhavesh%20Joshi%20Superhero%20(2018).mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nuUtbT376pIhgTxJuEVGFx9sBvz.jpg" group-title="▶ VOD BOLLYWOOD",Bachchhan Paandey (2022)
-https://stream.playcdn.de/playlist/780c9fb6510c7611b7837c8587905ebd/2/480.m3u8?x=1
+https://stream.playcdn.de/playlist/1d95166f82ec5d978e2a1aeaf0b57654/1/0.m3u8?x=1
 https://www.dropbox.com/scl/fi/p9kkauvwfn089x69pizhs/Bachchhan-Paandey.mp4?rlkey=y6174djof3i75n3besk7zv32p&st=9fe3iq9y&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/2cUfjsn5uCiDiTdkjiEQM2HXYLg.jpg" group-title="▶ VOD BOLLYWOOD",Masti (2004)
@@ -1838,6 +1841,14 @@ https://stream.playcdn.de/playlist/e63b36ddb2c77a7e1ce71e3079a9148d/2/480.m3u8?x
 ######################################################################▶ VOD INDIA#########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qy_V458iJ2CvWY6YeO9vWwJlum4pLbr4JdCM9sJAVw&s=10"
 
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5TxV3jkw5ILJMuyR7APFV39iOiF.jpg" group-title="▶ VOD INDIA",Secret Soldier (2026)
+https://pixeldrain.com/api/file/crivo16Z?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg" group-title="▶ VOD INDIA",Scene (2026)
+https://pixeldrain.com/api/file/iQg4xLo6?download
+https://stream.playcdn.de/playlist/5b9a2a9d061b55d7a3b236a184141842/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/4sMOtNG5oMNfBOc3WwWYzEJ3tnw.jpg" group-title="▶ VOD INDIA",Anbil Avan (2026)
 https://stream.playcdn.de/playlist/80a42f677230f6b26311a20f06c5d79f/1/0.m3u8?x=1
 
@@ -1849,6 +1860,7 @@ https://pixeldrain.com/api/file/hbZKxC32?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/m3zmkbaQSQgWVpNBGbfJlLU9jk8.jpg" group-title="▶ VOD INDIA",I'm Game (2026)
 https://pixeldrain.com/api/file/d593NENp?download
+https://stream.playcdn.de/playlist/380ea091af4d5cf71b4f4951349e27fc/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/1ei2UWNDRx5xKR7HjvEj17qExvL.jpg" group-title="▶ VOD INDIA",Jailer 2 (2026)
 https://pixeldrain.com/api/file/9jzjVbVF?download
