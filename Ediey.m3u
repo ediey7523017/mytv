@@ -102,7 +102,7 @@ https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 
 
 ############################################################### Unifi TV ################################################################
-group-logo="https://unifitv.com.my/assets/images/logo/unifi-tv-logo.svg"
+#EXTINF:-1 group-logo="https://unifitv.com.my/assets/images/logo/unifi-tv-logo.svg"
 
 #EXTINF:-1 tvg-id="101" tvg-logo="https://image-resizer-cloud-cdn.api.tmcms.quickplay.com/image/F01074B2-F6DD-441B-9477-1DF50C081978/0-16x9.png?width=530" group-title="Unifi TV",TV1
 #KODIPROP:inputstreamaddon=inputstream.adaptive
