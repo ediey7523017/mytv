@@ -1841,6 +1841,11 @@ https://stream.playcdn.de/playlist/e63b36ddb2c77a7e1ce71e3079a9148d/2/480.m3u8?x
 ######################################################################▶ VOD INDIA#########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qy_V458iJ2CvWY6YeO9vWwJlum4pLbr4JdCM9sJAVw&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg" group-title="▶ VOD INDIA",John Doe (2026)
+https://stream.playcdn.de/playlist/8eeee8ec803072d9e1055f4eadbb4e38/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/l526Yk6NJeEhxSx9dmRMPOwt3tT.jpg" group-title="▶ VOD INDIA",Bouma (2026)
+https://stream.playcdn.de/playlist/adced6e145ab44cd1b7a6e3b9ae5220e/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5TxV3jkw5ILJMuyR7APFV39iOiF.jpg" group-title="▶ VOD INDIA",Secret Soldier (2026)
 https://pixeldrain.com/api/file/crivo16Z?download
