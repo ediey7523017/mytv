@@ -1610,6 +1610,12 @@ https://hls.khflix.top/Calendar.Girl/index.m3u8
 ###################################################################### ▶ VOD ASEAN ######################################################################
 #EXTINF:-1 group-logo="https://yt3.googleusercontent.com/F5M-y3wnN24n1ukUyIXS2A5l_GlDi8yHCB3gVlNKdcP0zyLVKWv6Fli8LUEUiJ9PvWqlGs6g4w=s900-c-k-c0x00ffffff-no-rj"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/aD7L1GCNk9Rt6jUEDNJmw3uQLdK.jpg" group-title="▶ VOD ASEAN",Midnight Incense (2026)
+https://stream.playcdn.de/playlist/8425a02c7270129e4cc8bc0c3aed1cf1/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/flWf8cNQrlw1PXXW7uzPZPGRDHx.jpg" group-title="▶ VOD ASEAN",Kijsada Paradise (2026)
+https://stream.playcdn.de/playlist/44cf920a80d756dc7697a4b89b4779a5/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/u1vNaXc4OPdG5cpMlOFC1j2yQKb.jpg" group-title="▶ VOD ASEAN",Soul Snatcher (2026)
 https://stream.playcdn.de/playlist/5c1d38b11579b8de88c04d12445d2f93/1/0.m3u8?x=1
 
