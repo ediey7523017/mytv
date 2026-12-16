@@ -4,6 +4,33 @@
 ####################################################### ▶ VOD ENGLISH #########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTt1sddtmDYj_JDWy3-JkpOlxcHfh-7SYR6SKRzh7hNyCA9O7RgeuSFLVU7&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg" group-title="▶ VOD ENGLISH",I Play Rocky (2026)
+https://stream.playcdn.de/playlist/7bd32112f3702d643e2f655c8e4456c5/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg" group-title="▶ VOD ENGLISH",Proxies (2026)
+https://stream.playcdn.de/playlist/f3fdf61ef9fc464a584e5b0548e87756/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg" group-title="▶ VOD ENGLISH",Bad Day (2026)
+https://stream.playcdn.de/playlist/e20e610c99ed7b69a5aec244b7e426de/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ySkfsMQxSVokn5zYavQByFDrzsy.jpg" group-title="▶ VOD ENGLISH",Sense and Sensibility (2026)
+https://stream.playcdn.de/playlist/ecc519efd6112fab5b28f310c77ce095/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg" group-title="▶ VOD ENGLISH",How to Rob a Bank (2026)
+https://stream.playcdn.de/playlist/bc4f88f2d12a3cb4e0d2dd000c09df3c/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg" group-title="▶ VOD ENGLISH",Permafrost (2026)
+https://stream.playcdn.de/playlist/a9e1cc0efa1987b74cc61cdc7cb9398b/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg" group-title="▶ VOD ENGLISH",Paper Tiger (2026)
+https://pixeldrain.com/api/file/6kpzGmHj?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg" group-title="▶ VOD ENGLISH",Hershey (2026)
+https://pixeldrain.com/api/file/zqTZ8rYU?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg" group-title="▶ VOD ENGLISH",The Man with the Bag (2026)
+https://stream.playcdn.de/playlist/d4a36b4682d7c4e2d6c927ae025be31d/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/n5gSNf55KWfDc9hqP4H1KCCSutE.jpg" group-title="▶ VOD ENGLISH",The Cycle (2026)
 https://stream.playcdn.de/playlist/39a620581f136d9f49e112037f59f40a/1/0.m3u8?x=1
 
@@ -30,6 +57,9 @@ https://stream.playcdn.de/playlist/504cbeaccc40f932bad123df67f1cd0f/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg" group-title="▶ VOD ENGLISH",Clashing Through the Snow (2026)
 https://stream.playcdn.de/playlist/9a6035ded09e5fa03bbcbb39b722653f/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/atI81xXKNVah7PJFBo3aXqQKtnG.jpg" group-title="▶ VOD ENGLISH",Way of the Warrior Kid (2026)
+https://stream.playcdn.de/playlist/3de87f64ee914a4d49551088ebb74f1d/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/alsb3UC17kxIcytLWvwkmL0STgU.jpg" group-title="▶ VOD ENGLISH",Breeder (2026)
 https://stream.playcdn.de/playlist/7f3706a1bb74419e429572a2b3f60dec/1/0.m3u8?x=1
