@@ -10,6 +10,9 @@ https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/BTS%20THE%20RETURN%20
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tztql23n2UCoM76KyCSKoZxVUL1.jpg" group-title="▶ VOD KOREAN",BTS THE COMEBACK LIVE ARIRANG (2026)
 https://47247.ohflix.workers.dev/0:/x41/NewVersion5/baru52/BTS%20THE%20COMEBACK%20LIVE%20ARIRANG%202026-1-720.mp4
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/AjcHhagb6OVMgWoSi9GgUY9IvB0.jpg" group-title="▶ VOD KOREAN",Tristes Tropiques (2026)
+https://stream.playcdn.de/playlist/7dd535adce728a216925d777398f7842/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pLOlxCBMZrILZcj49J4Z8qKjIhc.jpg" group-title="▶ VOD KOREAN",Final Interview (2026)
 https://stream.playcdn.de/playlist/df8a1672cbfe61432e6a3a6ed8d62c5b/1/0.m3u8?x=1
 
@@ -18,6 +21,22 @@ https://pixeldrain.com/api/file/XoTz3BZN?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/Pl5mC3AptB2xsEhByYUZ4E9sXU.jpg" group-title="▶ VOD KOREAN",OK! Madam (2020)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Okay!%20Madam%202020-1-720.mp4
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/muuClflJMfI3rD9fFcXOhjBCxuA.jpg" group-title="▶ VOD KOREAN",WOW Bring it on (2025)
+https://pixeldrain.com/u/NHzj1qAB
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/w3gOOeebEqVtrf8RndlMRwkr4eT.jpg" group-title="▶ VOD KOREAN",Pain (2011)
+https://pixeldrain.com/api/file/oTsfJGyb?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7xNVM4UmFm27UUr52q7cxwYrrrW.jpg" group-title="▶ VOD KOREAN",Public Enemy (2002)
+https://pixeldrain.com/api/file/BVNMV3EB?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zUSFu3uQxsD9vnpF3pEA7DNtppz.jpg" group-title="▶ VOD KOREAN",The Tooth and the Nail (2017)
+https://pixeldrain.com/api/file/BWvFnrLy?download
+https://stream.playcdn.de/playlist/538674417cdb28a4ea93f439212376e8/2/480.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/jPP0gFDgdXRa1YgP8Cn8arzOHI3.jpg" group-title="▶ VOD KOREAN",Pepermint candy (2000)
+https://stream.playcdn.de/playlist/f6eafef4fa4cd4de244afd17e9339089/4/480.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9PX4rGgP1pXRlGcHkxzRsgvll8f.jpg" group-title="▶ VOD KOREAN",The Intern (2026)
 https://stream.playcdn.de/playlist/83521076bbb4ee65b3a7d0b54548d3f8/1/0.m3u8?x=1
@@ -4832,6 +4851,13 @@ https://media-eu.cloudbox.ph/bibamax/Kaka%20(2021)%20-%20720p.mp4
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/drFfcbfseYY6mbAT8Oq2A4uxFG4.jpg" group-title="▶ VIVAMAX",Shoot Shoot! Di Ko Siya Titigilan! (2021)
 https://cdn1.khflixcdnvideos.top/Shoot.shoot.Di.ko.siya.titigilan.mp4
 
+#EXTVLCOPT:http-referrer=https://khflix.com/
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/evFZy51ChzTwJaPmgZNKE4zrf89.jpg" group-title="▶ VIVAMAX",Kainan 2 (2026)
+https://cdn1.khflixcdnvideos.top/Kainan.2.2026.mp4
+
+#EXTVLCOPT:http-referrer=https://khflix.com/
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/krTfaaT29BnYG5hM0PxBn2qlUUw.jpg" group-title="▶ VIVAMAX",Kainan (2026)
+https://cdn1.khflixcdnvideos.top/Kainan.2026.mp4
 
 #EXTVLCOPT:http-referrer=https://khflix.com/
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vsfvcbHBfY64rfmsvV6DZFHyWgm.jpg" group-title="▶ VIVAMAX",Dirty Confexxions (2026)
@@ -4980,11 +5006,6 @@ https://cdn1.khflixcdnvideos.top/Daddy.s.Girl.2026.mp4
 https://cdn1.khflixcdnvideos.top/Ang.modista.2026.mp4
 
 #EXTVLCOPT:http-referrer=https://khflix.com/
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/skDPgdxQATycdxQzn8RQ5JV22jF.jpg" group-title="▶ VIVAMAX",Todo Kayod (2025)
-https://cdn1.khflixcdnvideos.top/Todo.Kayod.mp4
-https://1a-1791.com/video/fwe2/98/s8/2/W/s/B/l/WsBlz.aaa.mp4
-
-#EXTVLCOPT:http-referrer=https://khflix.com/
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pshGVNv4Fg5EYdEeZ83RlE6ivdM.jpg" group-title="▶ VIVAMAX",Booking (2026)
 https://cdn1.khflixcdnvideos.top/Booking.2026.mp4
 
@@ -5009,6 +5030,11 @@ https://cdn1.khflixcdnvideos.top/Viva.Hot.Babes.Muling.pagbukaka.2026.mp4
 https://cdn1.khflixcdnvideos.top/Todo.Kayod.2.2026.mp4
 
 #EXTVLCOPT:http-referrer=https://khflix.com/
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/skDPgdxQATycdxQzn8RQ5JV22jF.jpg" group-title="▶ VIVAMAX",Todo Kayod (2025)
+https://cdn1.khflixcdnvideos.top/Todo.Kayod.mp4
+https://1a-1791.com/video/fwe2/98/s8/2/W/s/B/l/WsBlz.aaa.mp4
+
+#EXTVLCOPT:http-referrer=https://khflix.com/
 #EXTINF:-1 type="movie" tvg-logo="https://imgkhflix.top/wp-content/uploads/2026/07/Sex-in-Public-2026_Vivamax_Khflix.jpg" group-title="▶ VIVAMAX",Sex in Public (2026)
 https://cdn1.khflixcdnvideos.top/Sex.in.Public.2026.mp4
 
@@ -5019,10 +5045,6 @@ https://cdn1.khflixcdnvideos.top/Bagong.Tukso.mp4
 #EXTVLCOPT:http-referrer=https://khflix.com/
 #EXTINF:-1 type="movie" tvg-logo="https://imgkhflix.top/wp-content/uploads/2026/05/c4qw05MZTTEIkHlDyWqn34LGdBu.jpg" group-title="▶ VIVAMAX",Pasakalye (2026)
 https://cdn1.khflixcdnvideos.top/Pasakalye.2026.mp4
-
-#EXTVLCOPT:http-referrer=https://khflix.com/
-#EXTINF:-1 type="movie" tvg-logo="https://imgkhflix.top/wp-content/uploads/2026/07/krTfaaT29BnYG5hM0PxBn2qlUUw.jpg" group-title="▶ VIVAMAX",Kainan (2026)
-https://cdn1.khflixcdnvideos.top/Kainan.2026.mp4
 
 #EXTVLCOPT:http-referrer=https://khflix.com/
 #EXTINF:-1 type="movie" tvg-logo="https://imgkhflix.top/wp-content/uploads/2026/07/Helena.2026.jpg" group-title="▶ VIVAMAX",Helena (2026)
