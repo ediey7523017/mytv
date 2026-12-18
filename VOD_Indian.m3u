@@ -4,8 +4,20 @@
 ##############################################################▶ VOD BOLLYWOOD##########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyjLN1NOXIlftGVyWkzhF5Pp_kjAJf_zfvkqUv4XRxw&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tvICKypVlW7Iio4KVs7NousbSKi.jpg" group-title="▶ VOD BOLLYWOOD",Udta Teer (2026)
+https://pixeldrain.com/api/file/jmPJuWtm?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg" group-title="▶ VOD BOLLYWOOD",Ramayana Rise of a Legend (2026)
+https://pixeldrain.com/api/file/wPjF5HHw?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6hnz23BtyAo0vuMOcYUoTejL953.jpg" group-title="▶ VOD BOLLYWOOD",Prahaar The Untold Story of Ujjwal Nikam (2026)
-https://stream.playcdn.de/playlist/43967c9204e0e799f9af123b32a853b8/1/0.m3u8?x=1
+https://pixeldrain.com/api/file/4fBufdCC?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9SmqfBuxlnybVeeV0IziY4N2rCv.jpg" group-title="▶ VOD BOLLYWOOD",Chor Nikal Ke Bhaga 2 (2026)
+https://pixeldrain.com/api/file/p9DvJNkg?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9d0rhU1s3VHH84bWxM0F6dEKUm2.jpg" group-title="▶ VOD BOLLYWOOD",Chor Nikal Ke Bhaga (2023)
+https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/tamil29/Chor%20Nikal%20Ke%20Bhaga%202023-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/zSRlij0VRLLpK12iKK4bUFdA2R2.jpg" group-title="▶ VOD BOLLYWOOD",Cult (2026)
 https://pixeldrain.com/api/file/gVnzqxqd?download
@@ -489,9 +501,6 @@ https://47244.ohflix.workers.dev/0:/x40/NewVersion5/tamil38/Brothers%202015-1-72
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/yRQkH26GZ7Qp9xkAMfmVNnkb1Ez.jpg" group-title="▶ VOD BOLLYWOOD",Lost (2023)
 https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/tamil28/Lost%202022.mp4
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9d0rhU1s3VHH84bWxM0F6dEKUm2.jpg" group-title="▶ VOD BOLLYWOOD",Chor Nikal Ke Bhaga (2023)
-https://47237.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion4/tamil29/Chor%20Nikal%20Ke%20Bhaga%202023-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6sysjlCKktlf0t0Ck4ArVNo1kai.jpg" group-title="▶ VOD BOLLYWOOD",Bhoot Police (2021)
 https://47234.ohflix.workers.dev/0:/x35/NewVersion3/tamil16/Bhoot%20Police%20(2021).mp4
@@ -1840,6 +1849,15 @@ https://stream.playcdn.de/playlist/e63b36ddb2c77a7e1ce71e3079a9148d/2/480.m3u8?x
 
 ######################################################################▶ VOD INDIA#########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qy_V458iJ2CvWY6YeO9vWwJlum4pLbr4JdCM9sJAVw&s=10"
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7u553w8lgRjRJho4dN74AIGWF5s.jpg" group-title="▶ VOD INDIA",Itllu Arjuna (2026)
+https://pixeldrain.com/api/file/oALFWuR9?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qMBlRfQNusaUhhBAIcHmforVTW5.jpg" group-title="▶ VOD INDIA",ENE Repeat (2026)
+https://pixeldrain.com/api/file/VLzBJAW8?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qCNlb53qFxIG1tgKtqM2y5zWaBL.jpg" group-title="▶ VOD INDIA",KilleR (2026)
+https://pixeldrain.com/api/file/ZbbU872J?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/rplUk1YBmMOYFQD1caNyTmY1F0u.jpg" group-title="▶ VOD INDIA",John Doe (2026)
 https://stream.playcdn.de/playlist/8eeee8ec803072d9e1055f4eadbb4e38/1/0.m3u8?x=1
