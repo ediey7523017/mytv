@@ -1629,6 +1629,9 @@ https://hls.khflix.top/Calendar.Girl/index.m3u8
 ###################################################################### ▶ VOD ASEAN ######################################################################
 #EXTINF:-1 group-logo="https://yt3.googleusercontent.com/F5M-y3wnN24n1ukUyIXS2A5l_GlDi8yHCB3gVlNKdcP0zyLVKWv6Fli8LUEUiJ9PvWqlGs6g4w=s900-c-k-c0x00ffffff-no-rj"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nltwSFWK9B5TdcARFovnOjUG4LK.jpg" group-title="▶ VOD ASEAN",Confessions of a Shaman (2026)
+https://pixeldrain.com/api/file/ceGmFwZm?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/aD7L1GCNk9Rt6jUEDNJmw3uQLdK.jpg" group-title="▶ VOD ASEAN",Midnight Incense (2026)
 https://stream.playcdn.de/playlist/8425a02c7270129e4cc8bc0c3aed1cf1/1/0.m3u8?x=1
 
@@ -1637,6 +1640,12 @@ https://stream.playcdn.de/playlist/44cf920a80d756dc7697a4b89b4779a5/1/0.m3u8?x=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/u1vNaXc4OPdG5cpMlOFC1j2yQKb.jpg" group-title="▶ VOD ASEAN",Soul Snatcher (2026)
 https://stream.playcdn.de/playlist/5c1d38b11579b8de88c04d12445d2f93/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/vPxVvwMduxySggqEyHpwQNtjbx6.jpg" group-title="▶ VOD ASEAN",The Stain (2026)
+https://pixeldrain.com/api/file/vgK24XvX?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/oiOxy2JtR23URJJEp6ryrMd8VH6.jpg" group-title="▶ VOD ASEAN",The Undertaker 2 Afterlife (2026)
+https://pixeldrain.com/api/file/ZXBNprym?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ayDNI6x8g3638uQSTmNqW9CeUUU.jpg" group-title="▶ VOD ASEAN",The Fatal Dealz (2026)
 https://stream.playcdn.de/playlist/a1c85961ef142495ea9f478c6035eee6/1/0.m3u8?x=1
@@ -1647,6 +1656,9 @@ https://pixeldrain.com/api/file/SZUEVKVP?download
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/6QgJQrClh9ej357yzLWgCxrjAmJ.jpg" group-title="▶ VOD ASEAN",Kung Fu Soccer (2026)
 https://stream.playcdn.de/playlist/bb4a16d550159a28aa08edafb13aaf28/1/0.m3u8?x=1
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/f9Anudrk4WFkJf91BGqTXl5rodI.jpg" group-title="▶ VOD ASEAN",Thai Fighters (2026)
+https://pixeldrain.com/api/file/JLZugR9E?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/qADBUb5ybrkRVGZEFF8Z4RuOwys.jpg" group-title="▶ VOD ASEAN",The Debt Collector (2026)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/The%20Debt%20Collector%202026-1-720.mp4
 
@@ -1655,6 +1667,9 @@ https://stream.playcdn.de/playlist/05f6bdd5f4f248cd494834c61082e992/4/480.m3u8?x
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/v6Wq7P2UvgkEIczgS1fiHBzoJ1m.jpg" group-title="▶ VOD ASEAN",Vanishing Point (2026)
 https://stream.playcdn.de/playlist/73aaae5fcbc8579bbb86ac450ce209f5/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/reuC6xNrjNrlCwKjSObLW3U4bqv.jpg" group-title="▶ VOD ASEAN",Serpent Beauty (2025)
+https://pixeldrain.com/api/file/tPg7Dyxw?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/m3YY0im3Y59VmiicgS0mfKVCdmb.jpg" group-title="▶ VOD ASEAN",Back to the Past (2025)
 https://pixeldrain.com/api/file/J9vzB6f4?download
@@ -1768,35 +1783,29 @@ https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Human%20Resource%2020
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/8iMPQl13q89jQhaA5nXb6UiT0t0.jpg" group-title="▶ VOD ASEAN",Panda Plan (2024)
 https://47244.ohflix.workers.dev/0:/x40/NewVersion5/baru47/Panda%20Plan%202024-1-720.mp4
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/asrLPsZMg75SxN1BooggGmpBwRO.jpg" group-title="▶ VOD ASEAN",Panda Plan 2 The Magical Tribe (2026)
+https://stream.playcdn.de/playlist/MhknKiRUBy0jP1p-bl03PysbKCJoDQUoIDRafnMCYHUVPQsKCSYvHnVlFilyU2Vu/40/480.m3u8
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5B7Px0GfJwNMRD5PWJW3d0seo7O.jpg" group-title="▶ VOD ASEAN",The Cursed Village (2025)
 https://stream.playcdn.de/playlist/9da61aa707d58858f0dc63a98ae46bc1/4/480.m3u8?x=1
 
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/asrLPsZMg75SxN1BooggGmpBwRO.jpg" group-title="▶ VOD ASEAN",Panda Plan 2 The Magical Tribe (2026)
-https://stream.playcdn.de/playlist/MhknKiRUBy0jP1p-bl03PysbKCJoDQUoIDRafnMCYHUVPQsKCSYvHnVlFilyU2Vu/40/480.m3u8
-https://www.dropbox.com/scl/fi/hwn7ixpquieicalwzp7oq/Panda.Plan.2.The.Magical.Tribe.2026.mp4?rlkey=06comp4ctf6qisloo104v3l8d&st=hycjrher&dl=1
-
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7hEhhmAF8Tr7g95fkbuxDpeR27b.jpg" group-title="▶ VOD ASEAN",A Writer’s Odyssey (2021)
 https://stream.playcdn.de/playlist/b243fef3c9e3b6293ee9c56eb8050630/10/480.m3u8
-https://www.dropbox.com/scl/fi/2828721smxqemgpprodif/a-writers-odyssey2021.mp4?rlkey=c5g8q5flsssjaif6cvtwpi44y&st=ugvxpqwa&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/pROBAIA3i5q3uwm0iX1lO0L0SzW.jpg" group-title="▶ VOD ASEAN",A Writer's Odyssey 2 (2025)
 https://stream.playcdn.de/playlist/NQogOiALBGwtNQ4_MFUvdXBVe353TFoWBxMzABxoCTt6TnB_ch1H/37/480.m3u8
-https://www.dropbox.com/scl/fi/gd2ovwko42vg15a83rdnc/A-Writers-Odyssey-2-2025.mp4?rlkey=hbsrcvz7pl2xb6exxq0ppwapm&st=q0lomzlk&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/eGJJhkGnaWS9oG44Mj0c5tfT4jQ.jpg" group-title="▶ VOD ASEAN",Graveyard Horror (2025)
-https://stream.playcdn.de/playlist/JQooOCAAFjMmfB8jMUI5Km9KeXxwVCAEABU7ExtvZ20mSih2IUo/41/480.m3u8
-https://www.dropbox.com/scl/fi/oj2u9j2zomb6slbr6lt3o/graveyard-horror-2025.mp4?rlkey=2dxz0i0e6aeglrfx7vr3cs8bl&st=s4c0xmc9&dl=1
+https://pixeldrain.com/api/file/iMUDmbxm?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/bLZa9AFfHawXLav28dKn1woyV47.jpg" group-title="▶ VOD ASEAN",Tharae The Exorcist (2025)
-https://www.dropbox.com/scl/fi/l05iuxasi86yifrgl82cx/Tha-Rae-The-Exorcist-2025.mp4?rlkey=ufsrabxtkfwvkr677fvkdxsuc&st=kbq0sje9&dl=1
+https://pixeldrain.com/api/file/M6pUdse3?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/cjQzJ9xFdaN9KAwu7HUImIgbc2Y.jpg" group-title="▶ VOD ASEAN",City Hunter (2024)
 https://stream.playcdn.de/playlist/1585967cec770ca30ad45fc9930d2e50/10/480.m3u8
-https://www.dropbox.com/scl/fi/ulsbosnl5l87evxchm3p2/City-Hunter.mp4?rlkey=54clff4qx9ls18kxaue6fw2pi&st=agsz7k4n&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gKTbEQJnkYXVZkq1g4ZakJ9Y16N.jpg" group-title="▶ VOD ASEAN",The Legend of The Condor Heroes The Dragon Tamer (2021)
 https://stream.playcdn.de/playlist/6b42586f621099ef319e0d795ee78640/2/480.m3u8
-https://www.dropbox.com/scl/fi/fjr4yzwsugkdus62xdb60/The-Legend-of-The-Condor-Heroes-The-Dragon-Tamer-2021.mp4?rlkey=3u3zubwspxsiarh6j9mv5dowk&st=031w07di&dl=1
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/76BkBITF6zdHWdtEsWePhekA5nw.jpg" group-title="▶ VOD ASEAN",The Djinn's Curse 2 (2026)
 https://stream.playcdn.de/playlist/a9ff3dcb3458debf4bdeeedc1b91e2dd/1/0.m3u8?x=1
@@ -2635,6 +2644,12 @@ https://www.dropbox.com/scl/fi/9ayig39kfulx0kpw8ehiv/Ice-Cold-Murder-Coffee-and-
 #################################################################### ▶ VOD INDONESIA ###################################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpDJ1J7Efjus2-AGxlHozOStPdnTOjHRr95nK_D7Z9KqzLL75fEsna6k9r&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/o2aUDzJxXJOGxfCyKF6oawHBf2d.jpg" group-title="▶ VOD INDONESIA",Cek Khodam (2026)
+https://pixeldrain.com/api/file/h9UfGgcA?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/nmJMx2pZxrewgyyUfnGuZvmgZVW.jpg" group-title="▶ VOD INDONESIA",Secrets (2026)
+https://pixeldrain.com/api/file/iMYzyTrB?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg" group-title="▶ VOD INDONESIA",The Ghost and The Gun (2026)
 https://pixeldrain.com/api/file/qB1HTGe3?download
 
@@ -2643,6 +2658,8 @@ https://pixeldrain.com/api/file/Tv1yV6uX?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/wLsxAzUjlkVS1QgG61IUpznUUG.jpg" group-title="▶ VOD INDONESIA",Dosa Penebusan atau Pengampunan (2026)
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ipyK7A2rXwcnHXGVWGK9iJDDT8h.jpg" group-title="▶ VOD INDONESIA",Para Perasuk (2026)
+https://pixeldrain.com/api/file/fFBxebR4?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9dDkd44FlBpiWimkaf8boZgFLkU.jpg" group-title="▶ VOD INDONESIA",402 Rumah Sakit Angker Korea (2026)
 https://pixeldrain.com/api/file/pYw2g7Tu?download
@@ -2687,7 +2704,7 @@ https://pixeldrain.com/api/file/H6qDwo5y?download
 https://pixeldrain.com/api/file/mPFGiJn7?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/4sYLSgUTwbudPu4GkU8LKWGXyRm.jpg" group-title="▶ VOD INDONESIA",Sekawan Limo (2024)
-https://playerx.seekplays.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/MGZA3cYXM-LkOly5P23ThA/6sy/ghsr6axs/tpofso/tt/index-f2-v1-a1.m3u8?v=1766826492
+https://47240.ohflix.workers.dev/0:/a67t55yflix/three/NewVersion5/baru45/Sekawan%20Limo%202024-1-720.mp4
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/ojERAje2AcmQO8o0mldUgnHDXUi.jpg" group-title="▶ VOD INDONESIA",Tiba Tiba Setan (2026)
 https://playerx.rpmplay.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/gDKLeLio6myuTfO0-RGKQw/nc9/5z1ivfbz/bjag8a/tt/index-f2-v1-a1.m3u8?v=1766826492
@@ -2696,8 +2713,7 @@ https://playerx.rpmplay.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/gDKLeLio
 https://playerx.rpmplay.online/hlsmod/p16-ad-site-sign-sg.tiktokcdn.com/XnxYElFA_j2p8Kv-bGdNMw/r81/lodt9jep/913lot/tt/index-f2-v1-a1.m3u8?v=1766826492
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/lfRmX6BMnDzUvd8AzDq9jrw8RiJ.jpg" group-title="▶ VOD INDONESIA",Arwah Sinden (2025)
-https://aws.flapdoodle.cyou/download/MXlScXU1Ukg5WHk2RV9sZ2x3MVFrS3lzRi1OckhpdVJwQDE3OTQ0OTIzODMwMTNAMjQwMjoxOTgwOjg4Njg6OWU1Nzo0NTI1OjE3Njg6Yzk1ZDpmM2UwQDlXQVlQWmZlUXFrWXJDbVhWNmdWSldEZG00dEpiZmsrQUZSNVUzK0dPakk9/NGEFILM.STORE.Arwah.Sinden.2025.WEB-DL.720p.mp4
-https://morencius.com/stream/dw6C2yjMSfFyj7Yr_IHd1Q/hjkrhuihghfvu/1794524285/42844839/index-v1-a1.m3u8
+https://drive.usercontent.google.com/download?id=1X7qddumMT7MMTFtd19csk55xDRD3AYvJ&authuser=0&confirm=t&uuid=005501b7-f773-4139-a5b9-b08a65ed066d&at=AHZVoIMkR9BCQAXWfGUVGb9bIvvv%3A1797577846662
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/aIUwa380i4HNaLyQFfzHjP9WZlN.jpg" group-title="▶ VOD INDONESIA",Sengkolo Petaka Satu Suro (2026)
 https://pixeldrain.com/api/file/M1jQicGM?download
@@ -2746,6 +2762,9 @@ https://dtacmuar-my.sharepoint.com/personal/mubi1_dtacmuar_onmicrosoft_com/_layo
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gTjRovjEDbZCsABVx3HQwjE6xmW.jpg" group-title="▶ VOD INDONESIA",Suzzanna Bernapas Dalam Kubur (2018)
 https://gdriveplayer.to/hlsplaylist.php?s=bU1jUkZmNEdYNkZSQjJRVVJUSnlHaGprbEh2VC8ySUhKSGx0NWRacUlUUT0%3D&idhls=QVE4YlV1R2ZVYXpzWWphbCt1NWN2S2gvbjB2Q21xOUcvZzBFd2tkdGt1SmVwVERqempLOEdFMGRwMmdhQnZOcw%3D%3D.m3u8
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/z3ZQXbY05pfeDwbozfxdbj7yQjM.jpg" group-title="▶ VOD INDONESIA",The Invisible Guest (2026)
+https://pixeldrain.com/api/file/QKhLyDjH?download
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gF6Ijrq5bixh4qemCuroRwXtbBc.jpg" group-title="▶ VOD INDONESIA",Hantu Dalam Sel (2026)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Hantu%20Dalam%20Sel%202026-1-720.mp4
 
@@ -2767,9 +2786,6 @@ https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Ghost%20Island%202024
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/uNAY68Dmh6pzJX6Xauk4rUX343j.jpg" group-title="▶ VOD INDONESIA",Pasar Setan (2024)
 https://47246.ohflix.workers.dev/0:/x41/NewVersion5/baru55/Pasar%20Setan%202024-1-720.mp4
-
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/z3ZQXbY05pfeDwbozfxdbj7yQjM.jpg" group-title="▶ VOD INDONESIA",The Invisible Guest (2026)
-https://pixeldrain.com/api/file/QKhLyDjH?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/jjQctlPPr6mZ32YueZHfQo4T1yv.jpg" group-title="▶ VOD INDONESIA",Nightmare Side Delusional (2019)
 https://47246.ohflix.workers.dev/0:/x40/NewVersion5/79/Nightmare%20Side%20(2019)-1-720.mp4
