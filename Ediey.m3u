@@ -1232,6 +1232,7 @@ http://tv.cloudcdn.me:80/live.ts?channelId=133069&uid=10223&deviceMac=00:1A:79:0
 
 #EXTINF:-1 tvg-id="75.VPlus" tvg-logo="https://i.ibb.co/Hf88xf0N/KIX-logo-svg.png" group-title="Asian Favorites",KIX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+http://202.169.224.203:8800/udp/239.9.1.21:1234
 http://iptv12k.com:35461/ahqxe1348/111111/13577
 
 
@@ -1289,6 +1290,7 @@ https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_primary.mpd
 
 #EXTINF:-1 tvg-id="570229.meWatch" tvg-logo="https://imageservice.starhub.otvse.com/images/v1/image/channel/GLOBAL_509/Logo?w=272" group-title="Movies",Rock Entertainment
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+http://202.169.224.203:8800/udp/239.9.1.8:1234
 http://013tv.com:8080/F12744/346751ce/298565
 http://iptv12k.com:35461/ahqxe1348/111111/13460
 
@@ -1610,7 +1612,9 @@ https://cdnssc.wewatch.asia/b3A9WTJsa1BUbENRa0kyT0VRNFJFUTRSalJCTkVZNVJURTJOamN5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
 http://iptv12k.com:35461/ahqxe1348/111111/13478
 
-###EXTINF:-1 tvg-id="DreamWorks HD" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Dreamworks_190x80_TV-Guide.png" group-title="Kids",Dreamworks
+#EXTINF:-1 tvg-id="DreamWorks HD" tvg-logo="https://linear-poster.astro.com.my/prod/logo/Dreamworks_190x80_TV-Guide.png" group-title="Kids",Dreamworks
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+http://202.169.224.203:8800/udp/239.9.1.19:1234
 
 
 ################################################################# Variety ################################################################
@@ -1681,6 +1685,7 @@ http://iptv12k.com:35461/ahqxe1348/111111/13440
 
 #EXTINF:-1 tvg-id="570217.meWatch" group-title="Variety" tvg-logo="https://linear-poster.astro.com.my/prod/logo/BBC_Lifestyle.png",BBC Lifestyle
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; 23129RA5FL Build/AQ3A.240829.003; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6998.39 Mobile Safari/537.36
+http://202.169.224.203:8800/udp/239.9.1.31:1234
 http://iptv12k.com:35461/ahqxe1348/111111/13529
 
 
