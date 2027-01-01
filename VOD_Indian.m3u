@@ -4,6 +4,18 @@
 ##############################################################▶ VOD BOLLYWOOD##########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeyjLN1NOXIlftGVyWkzhF5Pp_kjAJf_zfvkqUv4XRxw&s=10"
 
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/sPlCu6R8DHEld8dtOQXFOobnmTK.jpg" group-title="▶ VOD BOLLYWOOD",Haiwaan (2026)
+https://pixeldrain.com/api/file/89k1U2hF?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/5pjw3oUhvXzcAxeDPkWz7q84Kgi.jpg" group-title="▶ VOD BOLLYWOOD",Adhure Hum Adhure Tum (2026)
+https://stream.playcdn.de/playlist/a949980c1d16e245cd7c23407d71fd0c/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/npSoRDwI5OU66T5IHksEzACx3pC.jpg" group-title="▶ VOD BOLLYWOOD",Pehla Pyaar Doosri Baar (2026)
+https://stream.playcdn.de/playlist/af26c21d99cadb5af8a00473b2541f60/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/oC8kSyOdioegcXl8OfcG6uctyK2.jpg" group-title="▶ VOD BOLLYWOOD",Nakhrewaalii (2026)
+https://stream.playcdn.de/playlist/f549beeb26570bc3b016c22bef023df7/1/0.m3u8?x=1
+
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tvICKypVlW7Iio4KVs7NousbSKi.jpg" group-title="▶ VOD BOLLYWOOD",Udta Teer (2026)
 https://pixeldrain.com/api/file/jmPJuWtm?download
 
@@ -1849,6 +1861,15 @@ https://stream.playcdn.de/playlist/e63b36ddb2c77a7e1ce71e3079a9148d/2/480.m3u8?x
 
 ######################################################################▶ VOD INDIA#########################################################
 #EXTINF:-1 group-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3qy_V458iJ2CvWY6YeO9vWwJlum4pLbr4JdCM9sJAVw&s=10"
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/isRTYDJhKcv4Jv5JdJ173eMkdv.jpg" group-title="▶ VOD INDIA",Alias Rukmini (2026)
+https://stream.playcdn.de/playlist/873dee70af01fa1fbc57e82cb65be9f0/1/0.m3u8?x=1
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tN7NLrqxwhDsAgXuJSMg3CPmtTj.jpg" group-title="▶ VOD INDIA",Aakasamlo Oka Tara (2026)
+https://pixeldrain.com/api/file/CtAVgGFQ?download
+
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/tDJZJYT3GMpO0UbpSdmsBUM5fFH.jpg" group-title="▶ VOD INDIA",O.M Operation Mole (2026)
+https://pixeldrain.com/api/file/kmCMZqKs?download
 
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/7u553w8lgRjRJho4dN74AIGWF5s.jpg" group-title="▶ VOD INDIA",Itllu Arjuna (2026)
 https://pixeldrain.com/api/file/oALFWuR9?download
